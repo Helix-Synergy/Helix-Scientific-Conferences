@@ -107,21 +107,21 @@
 //     field: "tech",
 //     title: "World Science & Technology Summit",
 //     shortName: "TECHMATICS-2027",
-//     date: "Sep 24-25 | 2027",
+//     date: "Feb 22-23 | 2027",
 //     venue: "Osaka | Japan"
 //   },
 //   {
 //     field: "SCIENCE & TECHNOLOGY",
 //     title: "International conference on Quantum Computing & Information Science",
 //     shortName: "Quantum Computing-2027",
-//     date: "Sep 24-25 | 2027",
+//     date: "Feb 22-23 | 2027",
 //     venue: "Osaka | Japan"
 //   },
 //   {
 //     field: "e",
 //     title: "World Summit on Engineering, Energy & Applied Technologies",
 //     shortName: "EAT-2027",
-//     date: "Sep 24-25 | 2027",
+//     date: "Feb 22-23 | 2027",
 //  venue: "Osaka | Japan"
 //   },
   
@@ -129,23 +129,23 @@
 //     {
 //     field: "bio",
 //     title: "International Conference on Advanced Pharmaceutical Sciences",
-//     shortName: "PHARMTECH-2027",
-//     date: "Oct 22-23 | 2027",
-//     venue: "Singapore | Singapore City"
+//     shortName: "PHARMATECH-2027",
+//     date: "Mar 22-23 | 2027",
+//     venue: "Singapore | Singapore"
 //   },
 //   {
 //     field: "ee",
 //     title: "Global Conclave on Drug Discovery & Development Innovations",
 //     shortName: "Drugs-2027",
-//     date: "Oct 22-23 | 2027",
-//     venue: "Singapore | Singapore City"
+//     date: "Mar 22-23 | 2027",
+//     venue: "Singapore | Singapore"
 //   },
 //   {
 //     field: "n",
 //     title: "World Summit on Biologics, Biosimilars & Biopharmaceuticals",
 //     shortName: "Biosimilars-2027",
-//     date: "Oct 22-23 | 2027",
-//     venue: "Singapore | Singapore City"
+//     date: "Mar 22-23 | 2027",
+//     venue: "Singapore | Singapore"
 //   },
   
 //   // NURSING
@@ -153,21 +153,21 @@
 //     field: "nursing",
 //     title: "World summit on Nursing & Nurse Practices",
 //     shortName: "NURSESUMMIT-2027",
-//     date: "Nov 19-20 | 2027",
+//     date: "Aug 23-24 | 2027",
 //     venue: "Dubai | UAE"
 //   },
 //   {
 //     field: "NURSING",
 //     title: "International Conference on Critical Care & Emergency Nursing",
 //     shortName: "Critical Care-2027",
-//     date: "Nov 19-20 | 2027",
+//     date: "Aug 23-24 | 2027",
 //     venue: "Dubai | UAE"
 //   },
 //   {
 //     field: "Digi",
 //     title: "Global Digital Health, AI & Nursing Informatics Convlave",
 //     shortName: "Nursing Informative-2027",
-//     date: "Nov 19-20 | 2027",
+//     date: "Aug 23-24 | 2027",
 //     venue: "Dubai | UAE"
 
 //   }
@@ -270,7 +270,7 @@ const conferenceData = [
     field: "tech",
     title: "World Quantam Technology Summit",
     shortName: "QUANTUMTECH-2027",
-    date: "Sep 24-25 | 2027",
+    date: "Feb 22-23 | 2027",
     venue: "Osaka | Japan",
     link: "https://quantumtech.helixconferences.com/"
   },
@@ -278,7 +278,7 @@ const conferenceData = [
     field: "SCIENCE & TECHNOLOGY",
     title: "Zero-Trust Security & AI Defense Forum",
     shortName: "ZEROTRUSTAI-2027",
-    date: "Sep 24-25 | 2027",
+    date: "Feb 22-23 | 2027",
     venue: "Osaka | Japan",
         link: "https://zerotrust-ai.helixconferences.com/"
   },
@@ -286,7 +286,7 @@ const conferenceData = [
     field: "e",
     title: "Smart Materials, Nanotech & Advanced Manufacturing Congress",
     shortName: "SMARTMATERIALS-2027",
-    date: "Sep 24-25 | 2027",
+    date: "Feb 22-23 | 2027",
     venue: "Osaka | Japan",
         link: "https://smartmaterials.helixconferences.com/"
   },
@@ -295,43 +295,43 @@ const conferenceData = [
     field: "energy",
     title: "Advanced Materials & Clean Energy Forum",
     shortName: "MATENERGY-2027",
-    date: "Sep 24-25 | 2027",
+    date: "Feb 22-23 | 2027",
     venue: "Osaka | Japan",
         link: "https://advancedmaterials.helixconferences.com/"
   },
 // Pharmatech
   {
     field: "bio",
-    title: " Advanced Pharmaceutical Sciences Forum",
-    shortName: "PHARMTECH-2027",
-    date: "Oct 22-23 | 2027",
-    venue: "Singapore | Singapore City",
+    title: "Advanced Pharmaceutical Sciences Forum",
+    shortName: "PHARMATECH-2027",
+    date: "Mar 22-23 | 2027",
+    venue: "Singapore | Singapore",
     link: "https://pharmatech.helixconferences.com/"
   },
   {
     field: "ee",
     title: "AI Drug Discovery Conclave",
     shortName: "AIDRUG-2027",
-    date: "Oct 22-23 | 2027",
-    venue: "Singapore | Singapore City",
+    date: "Mar 22-23 | 2027",
+    venue: "Singapore | Singapore",
      link:"https://drugdiscovery.helixconferences.com/"
   },
   {
     field: "n",
     title: "Cell & Gene Therapy Manufacturing Summit",
     shortName: "CELLGENE-2027",
-    date: "Oct 22-23 | 2027",
-    venue: "Singapore | Singapore City",
+    date: "Mar 22-23 | 2027",
+    venue: "Singapore | Singapore",
          link:"https://cellgene.helixconferences.com/"
     
   },
   // 4
    {
     field: "pharma-access",
-    title: "Real-World Evidence & Pharma Access Forum",
+    title: "Pharmaceutical Access & Policy Summit",
     shortName: "PHARMACCESS-2027",
-    date: "Oct 22-23 | 2027",
-    venue: "Singapore | Singapore City",
+    date: "Mar 22-23 | 2027",
+    venue: "Singapore | Singapore",
     link:"https://pharma.helixconferences.com/"
   },
 // Nursing
@@ -339,32 +339,32 @@ const conferenceData = [
     field: "nursing",
     title: "Nursing & Nurse Practices Conclave",
     shortName: "NURSESUMMIT-2027",
-    date: "Nov 19-20 | 2027",
+    date: "Aug 23-24 | 2027",
     venue: "Dubai | UAE",
       link:"https://nursesummit.helixconferences.com/"
   },
   {
     field: "NURSING",
-    title: "AI & Digital Nursing Forum",
+    title: "AI in Nursing Practice & Leadership Forum",
     shortName: "AINURSE-2027",
-    date: "Nov 19-20 | 2027",
+    date: "Aug 23-24 | 2027",
     venue: "Dubai | UAE",
       link:"https://nursing.helixconferences.com/"
   },
   {
     field: "Digi",
-    title: "Critical & Emergency Care Summit",
+    title: "Emergency Response & Critical Care Summit",
     shortName: "ER-SUMMIT-2027",
-    date: "Nov 19-20 | 2027",
+    date: "Aug 23-24 | 2027",
     venue: "Dubai | UAE",
       link:"https://criticalcare.helixconferences.com/"
   },
   // 4
     {
     field: "nursing-lead",
-    title: "Nursing Leadership & Workforce Excellence Congress",
-    shortName: "ER-SUMMIT-2027",
-    date: "Nov 19-20 | 2027",
+    title: "Nursing Leadership & Workforce Excellence Summit",
+    shortName: "NURSELEAD-2027",
+    date: "Aug 23-24 | 2027",
     venue: "Dubai | UAE",
       link:"https://nursingleadership.helixconferences.com/"
   }
