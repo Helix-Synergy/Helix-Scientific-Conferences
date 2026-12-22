@@ -35,22 +35,22 @@
 //      {
 //     field: "Food-Meet",
 //     title: "Global Summit on Food, Agriculture & Environmental Sciences",
-//     shortName: "FOODMEET-2026",
-//     date: "Apr 23-24 | 2026",
+//     shortName: "FOODMEET-2027",
+//     date: "Apr 23-24 | 2027",
 //     venue: "Barcelona | Spain"
 //   },
 //   {
 //     field: "FOOD & AGRI",
 //     title: "World Summit on Sustainable Agricultural Practices",
-//     shortName: "Agriprac-2026",
-//     date: "Apr 23-24 | 2026",
+//     shortName: "Agriprac-2027",
+//     date: "Apr 23-24 | 2027",
 //     venue: "Barcelona | Spain"
 //   },
 //   {
 //     field: "Food",
 //     title: "Global Foodomics Conclave",
-//     shortName: "Foodomics-2026",
-//     date: "Apr 23-24 | 2026",
+//     shortName: "Foodomics-2027",
+//     date: "Apr 23-24 | 2027",
 //     venue: "Barcelona | Spain"
 //   },
  
@@ -59,23 +59,23 @@
 //    {
 //     field: "medical",
 //     title: "World Medical Conclave",
-//     shortName: "MEDICLAVE 2026",
-//     date: "May 21-22 | 2026",
+//     shortName: "MEDICLAVE 2027",
+//     date: "May 21-22 | 2027",
 //     venue: "Vienna | Austria"
 //   },
 
 //   {
 //     field: "Medi",
 //     title: "International Conference on Precision Medicine & Personalized Therapies",
-//     shortName: "Precision Medicine-2026",
-//     date: "May 21-22 | 2026",
+//     shortName: "Precision Medicine-2027",
+//     date: "May 21-22 | 2027",
 //     venue: "Vienna | Austria"
 //   },
 //   {
 //     field: "MEDICAL",
 //     title: "World Summit Preventive Medicine & Public Health Innovations",
-//     shortName: "Public Health-2026",
-//     date: "May 21-22 | 2026",
+//     shortName: "Public Health-2027",
+//     date: "May 21-22 | 2027",
 //     venue: "Vienna | Austria"
 //   },
   
@@ -83,22 +83,22 @@
 //    {
 //     field: "biocon",
 //     title: "International Conference on Applied Lifesciences",
-//     shortName: "BIOCON-2026",
-//     date: "Jun 25-26 | 2026",
+//     shortName: "BIOCON-2027",
+//     date: "Jun 25-26 | 2027",
 //     venue: "Amsterdam | Netherlands"
 //   },
 //   {
 //     field: "LIFE SCIENCES",
 //     title: "World Synthetic Biology & Bioengineering Conclave",
-//     shortName: "Synthetic Biology - 2026",
-//     date: "Jun 25-26 | 2026",
+//     shortName: "Synthetic Biology - 2027",
+//     date: "Jun 25-26 | 2027",
 //     venue: "Amsterdam | Netherlands"
 //   },
 //   {
 //     field: "Bio",
 //     title: "Global Colloquium on Biosolutions for Global Challenges",
-//     shortName: "Biosol -2026",
-//     date: "Jun 25-26 | 2026",
+//     shortName: "Biosol -2027",
+//     date: "Jun 25-26 | 2027",
 //     venue: "Amsterdam | Netherlands"
 //   },
   
@@ -106,22 +106,22 @@
 //     {
 //     field: "tech",
 //     title: "World Science & Technology Summit",
-//     shortName: "TECHMATICS-2026",
-//     date: "Sep 24-25 | 2026",
+//     shortName: "TECHMATICS-2027",
+//     date: "Sep 24-25 | 2027",
 //     venue: "Osaka | Japan"
 //   },
 //   {
 //     field: "SCIENCE & TECHNOLOGY",
 //     title: "International conference on Quantum Computing & Information Science",
-//     shortName: "Quantum Computing-2026",
-//     date: "Sep 24-25 | 2026",
+//     shortName: "Quantum Computing-2027",
+//     date: "Sep 24-25 | 2027",
 //     venue: "Osaka | Japan"
 //   },
 //   {
 //     field: "e",
 //     title: "World Summit on Engineering, Energy & Applied Technologies",
-//     shortName: "EAT-2026",
-//     date: "Sep 24-25 | 2026",
+//     shortName: "EAT-2027",
+//     date: "Sep 24-25 | 2027",
 //  venue: "Osaka | Japan"
 //   },
   
@@ -129,22 +129,22 @@
 //     {
 //     field: "bio",
 //     title: "International Conference on Advanced Pharmaceutical Sciences",
-//     shortName: "PHARMTECH-2026",
-//     date: "Oct 22-23 | 2026",
+//     shortName: "PHARMTECH-2027",
+//     date: "Oct 22-23 | 2027",
 //     venue: "Singapore | Singapore City"
 //   },
 //   {
 //     field: "ee",
 //     title: "Global Conclave on Drug Discovery & Development Innovations",
-//     shortName: "Drugs-2026",
-//     date: "Oct 22-23 | 2026",
+//     shortName: "Drugs-2027",
+//     date: "Oct 22-23 | 2027",
 //     venue: "Singapore | Singapore City"
 //   },
 //   {
 //     field: "n",
 //     title: "World Summit on Biologics, Biosimilars & Biopharmaceuticals",
-//     shortName: "Biosimilars-2026",
-//     date: "Oct 22-23 | 2026",
+//     shortName: "Biosimilars-2027",
+//     date: "Oct 22-23 | 2027",
 //     venue: "Singapore | Singapore City"
 //   },
   
@@ -152,22 +152,22 @@
 //     {
 //     field: "nursing",
 //     title: "World summit on Nursing & Nurse Practices",
-//     shortName: "NURSESUMMIT-2026",
-//     date: "Nov 19-20 | 2026",
+//     shortName: "NURSESUMMIT-2027",
+//     date: "Nov 19-20 | 2027",
 //     venue: "Dubai | UAE"
 //   },
 //   {
 //     field: "NURSING",
 //     title: "International Conference on Critical Care & Emergency Nursing",
-//     shortName: "Critical Care-2026",
-//     date: "Nov 19-20 | 2026",
+//     shortName: "Critical Care-2027",
+//     date: "Nov 19-20 | 2027",
 //     venue: "Dubai | UAE"
 //   },
 //   {
 //     field: "Digi",
 //     title: "Global Digital Health, AI & Nursing Informatics Convlave",
-//     shortName: "Nursing Informative-2026",
-//     date: "Nov 19-20 | 2026",
+//     shortName: "Nursing Informative-2027",
+//     date: "Nov 19-20 | 2027",
 //     venue: "Dubai | UAE"
 
 //   }
@@ -177,7 +177,7 @@
 //   return (
 //     <div className="conferences-container">
 // <header className="conferences-header">
-//   <h1>HELIX CONFERENCES - 2026</h1>
+//   <h1>HELIX CONFERENCES - 2027</h1>
 // </header>
 
       
@@ -269,24 +269,24 @@ const conferenceData = [
   {
     field: "tech",
     title: "World Quantam Technology Summit",
-    shortName: "QUANTUMTECH-2026",
-    date: "Sep 24-25 | 2026",
+    shortName: "QUANTUMTECH-2027",
+    date: "Sep 24-25 | 2027",
     venue: "Osaka | Japan",
     link: "https://quantumtech.helixconferences.com/"
   },
   {
     field: "SCIENCE & TECHNOLOGY",
     title: "Zero-Trust Security & AI Defense Forum",
-    shortName: "ZEROTRUSTAI-2026",
-    date: "Sep 24-25 | 2026",
+    shortName: "ZEROTRUSTAI-2027",
+    date: "Sep 24-25 | 2027",
     venue: "Osaka | Japan",
         link: "https://zerotrust-ai.helixconferences.com/"
   },
   {
     field: "e",
     title: "Smart Materials, Nanotech & Advanced Manufacturing Congress",
-    shortName: "SMARTMATERIALS-2026",
-    date: "Sep 24-25 | 2026",
+    shortName: "SMARTMATERIALS-2027",
+    date: "Sep 24-25 | 2027",
     venue: "Osaka | Japan",
         link: "https://smartmaterials.helixconferences.com/"
   },
@@ -294,8 +294,8 @@ const conferenceData = [
     {
     field: "energy",
     title: "Advanced Materials & Clean Energy Forum",
-    shortName: "MATENERGY-2026",
-    date: "Sep 24-25 | 2026",
+    shortName: "MATENERGY-2027",
+    date: "Sep 24-25 | 2027",
     venue: "Osaka | Japan",
         link: "https://advancedmaterials.helixconferences.com/"
   },
@@ -303,24 +303,24 @@ const conferenceData = [
   {
     field: "bio",
     title: " Advanced Pharmaceutical Sciences Forum",
-    shortName: "PHARMTECH-2026",
-    date: "Oct 22-23 | 2026",
+    shortName: "PHARMTECH-2027",
+    date: "Oct 22-23 | 2027",
     venue: "Singapore | Singapore City",
     link: "https://pharmatech.helixconferences.com/"
   },
   {
     field: "ee",
     title: "AI Drug Discovery Conclave",
-    shortName: "AIDRUG-2026",
-    date: "Oct 22-23 | 2026",
+    shortName: "AIDRUG-2027",
+    date: "Oct 22-23 | 2027",
     venue: "Singapore | Singapore City",
      link:"https://drugdiscovery.helixconferences.com/"
   },
   {
     field: "n",
     title: "Cell & Gene Therapy Manufacturing Summit",
-    shortName: "CELLGENE-2026",
-    date: "Oct 22-23 | 2026",
+    shortName: "CELLGENE-2027",
+    date: "Oct 22-23 | 2027",
     venue: "Singapore | Singapore City",
          link:"https://cellgene.helixconferences.com/"
     
@@ -329,8 +329,8 @@ const conferenceData = [
    {
     field: "pharma-access",
     title: "Real-World Evidence & Pharma Access Forum",
-    shortName: "PHARMACCESS-2026",
-    date: "Oct 22-23 | 2026",
+    shortName: "PHARMACCESS-2027",
+    date: "Oct 22-23 | 2027",
     venue: "Singapore | Singapore City",
     link:"https://pharma.helixconferences.com/"
   },
@@ -338,24 +338,24 @@ const conferenceData = [
   {
     field: "nursing",
     title: "Nursing & Nurse Practices Conclave",
-    shortName: "NURSESUMMIT-2026",
-    date: "Nov 19-20 | 2026",
+    shortName: "NURSESUMMIT-2027",
+    date: "Nov 19-20 | 2027",
     venue: "Dubai | UAE",
       link:"https://nursesummit.helixconferences.com/"
   },
   {
     field: "NURSING",
     title: "AI & Digital Nursing Forum",
-    shortName: "AINURSE-2026",
-    date: "Nov 19-20 | 2026",
+    shortName: "AINURSE-2027",
+    date: "Nov 19-20 | 2027",
     venue: "Dubai | UAE",
       link:"https://nursing.helixconferences.com/"
   },
   {
     field: "Digi",
     title: "Critical & Emergency Care Summit",
-    shortName: "ER-SUMMIT-2026",
-    date: "Nov 19-20 | 2026",
+    shortName: "ER-SUMMIT-2027",
+    date: "Nov 19-20 | 2027",
     venue: "Dubai | UAE",
       link:"https://criticalcare.helixconferences.com/"
   },
@@ -363,8 +363,8 @@ const conferenceData = [
     {
     field: "nursing-lead",
     title: "Nursing Leadership & Workforce Excellence Congress",
-    shortName: "ER-SUMMIT-2026",
-    date: "Nov 19-20 | 2026",
+    shortName: "ER-SUMMIT-2027",
+    date: "Nov 19-20 | 2027",
     venue: "Dubai | UAE",
       link:"https://nursingleadership.helixconferences.com/"
   }
@@ -498,7 +498,7 @@ const AllConferences = () => {
         <h1>HELIX CONFERENCES</h1>
       </header>
     <h2 className="text-center text-3xl font-semibold text-gray-700 mb-8">
-        Helix Conferences - 2026
+        Additional 2027 Conferences
       </h2>
       <div className="cards-container">
         {conferenceData.map((conference, index) => (
