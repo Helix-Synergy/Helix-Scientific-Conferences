@@ -156,8 +156,8 @@ function App() {
             <Route path="/journals" element={<Journals />} />
             <Route path="/contact" element={<Contact />} />
             {/* Call for papers */}
-            <Route path="/buy-a-ticket" element={<BuyATicket />} />
-            <Route path="/buy-ticket" element={<BuyATicket />} />
+            <Route path="/buy-a-ticket" element={<RegistrationForm />} />
+            <Route path="/buy-ticket" element={<RegistrationForm />} />
             <Route path="/committees" element={<Committees />} />
             <Route path="/speakers" element={<Speakers />} />
             <Route path="/schedule" element={<Schedule />} />
