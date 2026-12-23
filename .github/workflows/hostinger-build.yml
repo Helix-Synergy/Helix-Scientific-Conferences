@@ -1,0 +1,58 @@
+name: Hostinger production build
+
+on:
+  push:
+    branches:
+      - ci/hostinger-build-artifact
+  pull_request:
+    branches:
+      - master
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install locked dependencies
+        run: npm ci --legacy-peer-deps
+
+      - name: Create production build
+        run: npm run build
+        env:
+          CI: "false"
+
+      - name: Validate build output
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s build/index.html
+          test -d build/static/js
+          find build/static/js -maxdepth 1 -type f -name '*.js' | grep -q .
+          test -s build/sitemap.xml
+          echo "Build output validated."
+          echo "JavaScript bundles:"
+          find build/static/js -maxdepth 1 -type f -name '*.js' -printf '%f %s bytes\n'
+
+      - name: Package Hostinger upload
+        run: zip -qr hostinger-build.zip build
+
+      - name: Upload production package
+        uses: actions/upload-artifact@v4
+        with:
+          name: helix-conferences-hostinger-build
+          path: hostinger-build.zip
+          if-no-files-found: error
+          retention-days: 7
