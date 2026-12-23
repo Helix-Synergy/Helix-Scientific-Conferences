@@ -1,5 +1,6 @@
 import React from 'react';
 import './AllConferences.css';
+import SEO from '../components/SEO';
 
 // Image URLs for each field
 const fieldImages = {
