@@ -1,7 +1,8 @@
 import React, { useEffect } from 'react';
 import { motion, useAnimation } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
-import { AcademicCapIcon, BriefcaseIcon } from '@heroicons/react/24/outline'; // Example icons
+import { AcademicCapIcon, BriefcaseIcon } from '@heroicons/react/24/outline';
+import SEO from '../components/SEO';
 
 const Speakers = () => {
   const speakers = [
@@ -81,6 +82,14 @@ const Speakers = () => {
 
   return (
     <div className="min-h-screen relative overflow-hidden text-white py-20 px-4 bg-gray-900">
+      <SEO
+        title="Conference Speakers | Helix Conferences"
+        description="Meet the experts and keynote speakers sharing research, insights and practical knowledge at Helix Conferences' international events."
+        keywords="conference speakers, keynote speakers, scientific experts, international conferences, Helix Conferences"
+        url="https://helixconferences.com/speakers"
+        canonical="https://helixconferences.com/speakers"
+        image="https://helixconferences.com/social-preview.jpg"
+      />
       {/* Background: Spotlight Effect */}
       <div
         className="absolute inset-0 z-0"

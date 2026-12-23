@@ -1,5 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
+import SEO from '../components/SEO';
 
 const PrivacyPolicy = () => {
   const pageVariants = {
@@ -14,6 +15,14 @@ const PrivacyPolicy = () => {
       initial="hidden"
       animate="visible"
     >
+      <SEO
+        title="Privacy Policy | Helix Conferences"
+        description="Learn how Helix Conferences collects, uses and protects personal information shared through our website, event enquiries and registrations."
+        keywords="Helix Conferences privacy policy, personal data, website privacy, data protection, event registration"
+        url="https://helixconferences.com/privacy-policy"
+        canonical="https://helixconferences.com/privacy-policy"
+        image="https://helixconferences.com/social-preview.jpg"
+      />
       <div className="w-full max-w-4xl bg-white p-8 md:p-12 rounded-xl shadow-lg">
         <h1 className="text-4xl md:text-5xl font-bold mb-2 text-[#2d3748]">Privacy Policy</h1>
         <p className="text-sm text-[#718096] mb-8 pb-4 border-b border-gray-200">

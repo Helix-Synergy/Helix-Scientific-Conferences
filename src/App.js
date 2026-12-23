@@ -7,7 +7,6 @@ import Layout from "./components/Layout/Layout";
 // Import your page components
 import Home from "./pages/Home";
 import AboutUs from "./pages/AboutUs";
-import Conferences from "./pages/Conferences";
 import Hybrids from "./pages/Hybrids";
 import Webinars from "./pages/Webinars";
 import Testimonials from "./pages/Testimonials";
@@ -96,11 +95,6 @@ function App() {
     // Ping immediately on load
     keepServerAwake();
 
-    // ⏱️ Ping every 1 minute (60,000 ms)
-    const interval = setInterval(keepServerAwake, 60000);
-
-    // Clear interval on unmount
-    return () => clearInterval(interval);
   }, []);
 
   useEffect(() => {
@@ -154,25 +148,23 @@ function App() {
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<AboutUs />} />
-            {/* <Route path="/conferences" element={<Conferences />} /> */}
             <Route path="/conference" element={<Hybrids />} />
+            <Route path="/hybrid-events" element={<Hybrids />} />
             <Route path="/webinars" element={<Webinars />} />
             <Route path="/testimonials" element={<Testimonials />} />
             <Route path="/blog" element={<Blog />} />
             <Route path="/journals" element={<Journals />} />
             <Route path="/contact" element={<Contact />} />
             {/* Call for papers */}
-            <Route path="/call-for-papers" element={<CallForPapers />}></Route>
             <Route path="/buy-a-ticket" element={<BuyATicket />} />
+            <Route path="/buy-ticket" element={<BuyATicket />} />
             <Route path="/committees" element={<Committees />} />
             <Route path="/speakers" element={<Speakers />} />
             <Route path="/schedule" element={<Schedule />} />
             <Route path="/gallery" element={<Gallery />} />
             <Route path="/call-for-papers" element={<CallForPapers />} />
-            <Route
-              path="/Conferences"
-              element={<AllConferences />}
-            ></Route>
+            <Route path="/conferences" element={<AllConferences />} />
+            <Route path="/Conferences" element={<AllConferences />} />
             {/* --- Routes for the Registration Form --- */}
             <Route path="/terms-of-use" element={<TermsOfUse />} />
             <Route path="/privacy-policy" element={<PrivacyPolicy />} />

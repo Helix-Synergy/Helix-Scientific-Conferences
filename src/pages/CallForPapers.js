@@ -1,6 +1,7 @@
 import React, { useState,useRef } from 'react';
 import { motion } from 'framer-motion';
 import { ChevronDownIcon } from '@heroicons/react/24/outline';
+import SEO from '../components/SEO';
 
 const CallForPapers = () => {
   const [selectedConference, setSelectedConference] = useState('');
@@ -152,6 +153,14 @@ const dropdownRef = useRef(null);
 
   return (
     <div className="min-h-screen relative overflow-hidden text-white bg-gray-900">
+      <SEO
+        title="Call for Papers | Helix Conferences"
+        description="Submit an abstract for presentation at Helix Conferences' international scientific, medical, technology, food and life-sciences events."
+        keywords="call for papers, abstract submission, international conferences, research presentations, scientific conferences, Helix Conferences"
+        url="https://helixconferences.com/call-for-papers"
+        canonical="https://helixconferences.com/call-for-papers"
+        image="https://helixconferences.com/social-preview.jpg"
+      />
       {/* Background: Gentle, Flowing Wave Animation */}
       <div
         className="absolute inset-0 z-0"

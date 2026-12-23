@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react';
 import { motion, useAnimation } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
+import SEO from '../components/SEO';
 
 const Committees = () => {
   const committeeMembers = [
@@ -80,6 +81,14 @@ const Committees = () => {
 
   return (
     <div className="min-h-screen relative overflow-hidden text-white py-20 px-4 bg-gray-900">
+      <SEO
+        title="Conference Committees | Helix Conferences"
+        description="Meet the scientific and organizing committees supporting the academic quality and delivery of Helix Conferences' international events."
+        keywords="conference committees, scientific committee, organizing committee, Helix Conferences, international conferences"
+        url="https://helixconferences.com/committees"
+        canonical="https://helixconferences.com/committees"
+        image="https://helixconferences.com/social-preview.jpg"
+      />
       {/* Background: Grid of Subtle, Animated Squares */}
       <div className="absolute inset-0 z-0 overflow-hidden">
         <div

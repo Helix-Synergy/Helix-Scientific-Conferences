@@ -53,6 +53,8 @@ const handleSubmit = async (e) => {
     <div className="min-h-screen relative overflow-hidden text-white bg-gray-900">
       <Helmet>
         {/* Title */}
+        <link rel="canonical" href="https://helixconferences.com/contact" />
+        <meta name="twitter:url" content="https://helixconferences.com/contact" />
         <title>
           Get in Touch with Helix Conferences | Global Events & Support
         </title>
@@ -60,7 +62,7 @@ const handleSubmit = async (e) => {
         {/* Meta Description */}
         <meta
           name="description"
-          content="Reach Helix Conferences for event inquiries, collaborations, or support. Call +1 757 656 7778 (USA) or +91 9000146000 (India), or email hello@helixconferences.com. We're here to connect ideas worldwide."
+          content="Contact Helix Conferences for event enquiries, partnerships, registration assistance and support for our international scientific and professional events."
         />
 
         {/* Keywords */}

@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ClockIcon, MapPinIcon } from '@heroicons/react/24/outline'; // Example icons
+import { ClockIcon, MapPinIcon } from '@heroicons/react/24/outline';
+import SEO from '../components/SEO';
 
 const Schedule = () => {
   const [activeDay, setActiveDay] = useState('Day 1');
@@ -46,6 +47,14 @@ const Schedule = () => {
 
   return (
     <div className="min-h-screen relative overflow-hidden text-white py-20 px-4 bg-gray-900">
+      <SEO
+        title="Conference Schedule | Helix Conferences"
+        description="Explore session timings, keynote presentations, workshops and event activities in the Helix Conferences programme."
+        keywords="conference schedule, event programme, keynote sessions, workshops, Helix Conferences"
+        url="https://helixconferences.com/schedule"
+        canonical="https://helixconferences.com/schedule"
+        image="https://helixconferences.com/social-preview.jpg"
+      />
       {/* Background: Time-lapse Cloud Movement */}
       <div
         className="absolute inset-0 z-0 bg-cover bg-center"

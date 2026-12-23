@@ -6,7 +6,6 @@ import InnovationSection from "../components/home/InnovationSection";
 // import SatisfiedClientCounter from '../components/home/SatisfiedClientCounter';
 import AutoScrollingCarousel from "../components/home/AutoScrollingCarousel";
 import hybridEventsData from "../data/hybridsData1";
-import webinarsData from "../data/webinarsData1";
 // import AutoImageCarousel from '../components/common/AutoImageCarousel'; // Ensure this path is correct if you're using it
 import JournalsSection from "../components/home/JournalsSection";
 import HomeTestimonialsSection from "../components/home/HomeTestimonialsSection";
@@ -15,9 +14,6 @@ import { Link } from "react-router-dom";
 const homeHybridEvents = hybridEventsData.slice(0, 5)
 function Home() {
   // If you are using AutoImageCarousel, define its images here
-const HandleAllConferences=()=>{
-
-}
   return (
     <div className="home-page">
       <SEO
@@ -72,39 +68,7 @@ const HandleAllConferences=()=>{
                 "query-input": "required name=search_term_string",
               },
             },
-            {
-              "@type": "Event",
-              "@id": "https://helixconferences.com/#event",
-              name: "Helix Global Events 2025",
-              startDate: "2025-01-01",
-              endDate: "2025-12-31",
-              eventAttendanceMode:
-                "https://schema.org/MixedEventAttendanceMode",
-              eventStatus: "https://schema.org/EventScheduled",
-              location: [
-                {
-                  "@type": "Place",
-                  name: "Worldwide Venues",
-                  address: {
-                    "@type": "PostalAddress",
-                    addressLocality: "Global",
-                    addressCountry: "Worldwide",
-                  },
-                },
-                {
-                  "@type": "VirtualLocation",
-                  url: "https://helixconferences.com",
-                },
-              ],
-              image: "https://helixconferences.com/images/events-banner.jpg",
-              description:
-                "Join Helix Conferences for world-class professional events, including conferences, webinars, workshops, expos, and exhibitions.",
-              organizer: {
-                "@type": "Organization",
-                name: "Helix Conferences",
-                url: "https://helixconferences.com",
-              },
-            },
+
           ],
         }}
       />

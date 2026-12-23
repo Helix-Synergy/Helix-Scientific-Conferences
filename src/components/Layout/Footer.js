@@ -149,8 +149,18 @@ function Footer() {
     },
     {
       name: "Conference",
-      to: "/Conferences",
+      to: "/conferences",
       icon: <BuildingLibraryIcon className="w-5 h-5 mr-2" />,
+    },
+    {
+      name: "Hybrid Events",
+      to: "/hybrid-events",
+      icon: <BuildingLibraryIcon className="w-5 h-5 mr-2" />,
+    },
+    {
+      name: "Webinars",
+      to: "/webinars",
+      icon: <VideoCameraIcon className="w-5 h-5 mr-2" />,
     },
     {
       name: "Journals",
@@ -161,6 +171,11 @@ function Footer() {
       name: "Gallery",
       to: "/gallery",
       icon: <PhotoIcon className="w-5 h-5 mr-2" />,
+    },
+    {
+      name: "Blog",
+      to: "/blog",
+      icon: <PencilSquareIcon className="w-5 h-5 mr-2" />,
     },
     {
       name: "Testimonials",
@@ -178,9 +193,6 @@ function Footer() {
       icon: <EnvelopeIcon className="w-5 h-5 mr-2" />,
     },
 
-    // { name: 'Webinars', to: '/webinars', icon: <VideoCameraIcon className="w-5 h-5 mr-2" /> },
-
-    // { name: 'Blog', to: '/blog', icon: <PencilSquareIcon className="w-5 h-5 mr-2" /> },
   ];
 
   const socialMediaLinks = [
@@ -525,7 +537,7 @@ function Footer() {
               <p className="mb-4 md:mb-0 text-center">
                 Copyright © {new Date().getFullYear()}{" "}
                 <Link
-                  to="/Conferences"
+                  to="/conferences"
                   className="
                     hover:opacity-80 transition-opacity duration-200
                     text-transparent font-semibold

@@ -154,16 +154,16 @@ const RegistrationPage = () => {
       title="Conference Registration | Buy Tickets & Reserve Your Slot | Helix Conferences"
       description="Register for global conferences, reserve your academic slot, and connect with experts. Buy tickets and secure your participation in Helix Conferences."
       keywords="conference registration, buy ticket, reserve slot, academic registration, event registration, conference tickets, Helix Conferences"
-      url="https://helixconferences.com/registration"
+      url="https://helixconferences.com/buy-a-ticket"
       image="https://helixconferences.com/social-preview.jpg"
-      canonical="https://helixconferences.com/registration"
+      canonical="https://helixconferences.com/buy-a-ticket"
       schema={{
         "@context": "https://schema.org",
         "@type": "WebPage",
         name: "Conference Registration",
         description:
           "Register for conferences, buy tickets, and reserve your academic participation slot at Helix Conferences.",
-        url: "https://helixconferences.com/registration",
+        url: "https://helixconferences.com/buy-a-ticket",
       }}
     />
 
