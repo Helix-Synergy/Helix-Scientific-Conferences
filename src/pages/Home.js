@@ -6,7 +6,6 @@ import InnovationSection from "../components/home/InnovationSection";
 // import SatisfiedClientCounter from '../components/home/SatisfiedClientCounter';
 import AutoScrollingCarousel from "../components/home/AutoScrollingCarousel";
 import hybridEventsData from "../data/hybridsData1";
-import webinarsData from "../data/webinarsData1";
 // import AutoImageCarousel from '../components/common/AutoImageCarousel'; // Ensure this path is correct if you're using it
 import JournalsSection from "../components/home/JournalsSection";
 import HomeTestimonialsSection from "../components/home/HomeTestimonialsSection";
@@ -15,9 +14,6 @@ import { Link } from "react-router-dom";
 const homeHybridEvents = hybridEventsData.slice(0, 5)
 function Home() {
   // If you are using AutoImageCarousel, define its images here
-const HandleAllConferences=()=>{
-
-}
   return (
     <div className="home-page">
       <SEO
