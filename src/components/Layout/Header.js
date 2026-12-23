@@ -118,6 +118,8 @@ function Header() {
       "/",
       "/about",
       "/conference",
+      "/hybrid-events",
+      "/conferences",
       "/webinars",
       "/gallery",
       "/testimonials",
@@ -126,7 +128,7 @@ function Header() {
       "/journals",
       "/contact",
       "/call-for-papers",
-      "/Conferences"
+      "/conferences"
     ];
     const sortedPrimaryPaths = primaryPaths.sort((a, b) => b.length - a.length); // Longer paths first for better match
 
@@ -310,7 +312,7 @@ function Header() {
 
         {/* Hybrids */}
         <MotionNavLink // <-- CHANGE 1: Use MotionNavLink
-          to="/Conferences"
+          to="/conferences"
           className={`
             relative h-full flex items-center justify-center
             text-black text-base font-semibold whitespace-nowrap px-4 py-2 z-20 group
@@ -320,7 +322,7 @@ function Header() {
             handleLinkMouseEnter();
           }}
           onMouseLeave={handleNavLinkMouseLeave}
-          ref={(el) => (navRefs.current["/Conferences"] = el)}
+          ref={(el) => (navRefs.current["/conferences"] = el)}
         >
           <MicrophoneIcon className="h-5 w-5 mr-1 text-black group-hover:rotate-[380deg] transition-transform duration-200" />
           Conferences
@@ -563,7 +565,7 @@ function Header() {
             <motion.div variants={mobileMenuItemVariants} className="w-full">
               <NavLink
                 to="/Conferences"
-                className={mobileNavLinkClasses("/hybrids")}
+                className={mobileNavLinkClasses("/conferences")}
                 onClick={() => setIsMobileMenuOpen(false)}
                 onMouseEnter={handleLinkMouseEnter}
                 onMouseLeave={handleLinkMouseLeave}
