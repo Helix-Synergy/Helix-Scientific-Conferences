@@ -1,233 +1,6 @@
-// import React from 'react';
-// import './AllConferences.css';
-
-// // Image URLs for each field (you can replace these with actual images)
-// const fieldImages = {
-//   "FOOD & AGRI": "https://images.unsplash.com/photo-1490818387583-1baba5e638af?w=400&h=250&fit=crop",
-//   "MEDICAL": "https://images.unsplash.com/photo-1516549655669-df565bcfbc19?w=400&h=250&fit=crop",
-//   "LIFE SCIENCES": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=400&h=250&fit=crop",
-//   "SCIENCE & TECHNOLOGY": "https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?w=400&h=250&fit=crop",
-//   "PHARMA": "https://images.unsplash.com/photo-1585435557343-3b092031d77a?w=400&h=250&fit=crop",
-//   "NURSING": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=400&h=250&fit=crop",
-//   "Digi": "https://cdn.sanity.io/images/0vv8moc6/mhe/7fbfb1af70cd235247dcf65e5d4aa94b3d02cd1a-8500x4000.jpg?fit=crop&auto=format",
-//   "Food":"https://tse4.mm.bing.net/th/id/OIP.o0uJsoIlV3JTZo9K6qEDrQHaE7?pid=Api&P=0&h=180",
-//   "Medi":"https://wallpaperaccess.com/full/3275630.jpg",
-//   "Bio":"https://wallpapercave.com/wp/wp9283244.jpg",
-//   "e":"https://wallpaperaccess.com/full/3310619.jpg",
-//   "ee":"https://www.idbs.com/wp-content/uploads/2024/01/BL_Blog_Feature_Image_PR_9_Webpage_2048x1152.png",
-//   "n":"https://tse2.mm.bing.net/th/id/OIP.M-gUvAXPG88mKN_9tx2uBAHaEK?pid=Api&P=0&h=180",
-//   "Food-Meet":"https://images.squarespace-cdn.com/content/v1/57879a6cbebafb879f256735/1712835327056-D280SHVHRBB49J5M58TM/CH040421-5.jpg",
-//   "osaka":"https://wallpapers.com/images/hd/information-technology-1920-x-1080-background-yj5lntx9lzio3yiz.jpg",
-//   "tech":"https://wallpapers.com/images/hd/information-technology-1920-x-1080-background-yj5lntx9lzio3yiz.jpg",
-//   "bio":" https://florenciahealthcare.com/wp-content/uploads/2023/10/Slider-01.jpg",
-//   "medical":"https://www.pixelstalk.net/wp-content/uploads/images1/Medical-Wallpapers-HD-Free-download.jpg",
-//   "biocon":"https://thesaudiboom.com/wp-content/uploads/2024/01/1-Saudi-Arabia-Launches-National-Biotechnology-Strategy-To-Become-Global-BioTech-Hub-by-2040-scaled.jpeg",
-//   "nursing":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlogsZ1LK2PopL1jGerEig3DzWzYk2I8_I3A&s"
-
-
-
-
-
-// };
-
-// const conferenceData = [
-//   // FOOD & AGRI
-//      {
-//     field: "Food-Meet",
-//     title: "Global Summit on Food, Agriculture & Environmental Sciences",
-//     shortName: "FOODMEET-2026",
-//     date: "Apr 23-24 | 2026",
-//     venue: "Barcelona | Spain"
-//   },
-//   {
-//     field: "FOOD & AGRI",
-//     title: "World Summit on Sustainable Agricultural Practices",
-//     shortName: "Agriprac-2026",
-//     date: "Apr 23-24 | 2026",
-//     venue: "Barcelona | Spain"
-//   },
-//   {
-//     field: "Food",
-//     title: "Global Foodomics Conclave",
-//     shortName: "Foodomics-2026",
-//     date: "Apr 23-24 | 2026",
-//     venue: "Barcelona | Spain"
-//   },
- 
-  
-//   // MEDICAL
-//    {
-//     field: "medical",
-//     title: "World Medical Conclave",
-//     shortName: "MEDICLAVE 2026",
-//     date: "May 21-22 | 2026",
-//     venue: "Vienna | Austria"
-//   },
-
-//   {
-//     field: "Medi",
-//     title: "International Conference on Precision Medicine & Personalized Therapies",
-//     shortName: "Precision Medicine-2026",
-//     date: "May 21-22 | 2026",
-//     venue: "Vienna | Austria"
-//   },
-//   {
-//     field: "MEDICAL",
-//     title: "World Summit Preventive Medicine & Public Health Innovations",
-//     shortName: "Public Health-2026",
-//     date: "May 21-22 | 2026",
-//     venue: "Vienna | Austria"
-//   },
-  
-//   // LIFE SCIENCES
-//    {
-//     field: "biocon",
-//     title: "International Conference on Applied Lifesciences",
-//     shortName: "BIOCON-2026",
-//     date: "Jun 25-26 | 2026",
-//     venue: "Amsterdam | Netherlands"
-//   },
-//   {
-//     field: "LIFE SCIENCES",
-//     title: "World Synthetic Biology & Bioengineering Conclave",
-//     shortName: "Synthetic Biology - 2026",
-//     date: "Jun 25-26 | 2026",
-//     venue: "Amsterdam | Netherlands"
-//   },
-//   {
-//     field: "Bio",
-//     title: "Global Colloquium on Biosolutions for Global Challenges",
-//     shortName: "Biosol -2026",
-//     date: "Jun 25-26 | 2026",
-//     venue: "Amsterdam | Netherlands"
-//   },
-  
-//   // SCIENCE & TECHNOLOGY
-//     {
-//     field: "tech",
-//     title: "World Science & Technology Summit",
-//     shortName: "TECHMATICS-2026",
-//     date: "Sep 24-25 | 2026",
-//     venue: "Osaka | Japan"
-//   },
-//   {
-//     field: "SCIENCE & TECHNOLOGY",
-//     title: "International conference on Quantum Computing & Information Science",
-//     shortName: "Quantum Computing-2026",
-//     date: "Sep 24-25 | 2026",
-//     venue: "Osaka | Japan"
-//   },
-//   {
-//     field: "e",
-//     title: "World Summit on Engineering, Energy & Applied Technologies",
-//     shortName: "EAT-2026",
-//     date: "Sep 24-25 | 2026",
-//  venue: "Osaka | Japan"
-//   },
-  
-//   // PHARMA
-//     {
-//     field: "bio",
-//     title: "International Conference on Advanced Pharmaceutical Sciences",
-//     shortName: "PHARMTECH-2026",
-//     date: "Oct 22-23 | 2026",
-//     venue: "Singapore | Singapore City"
-//   },
-//   {
-//     field: "ee",
-//     title: "Global Conclave on Drug Discovery & Development Innovations",
-//     shortName: "Drugs-2026",
-//     date: "Oct 22-23 | 2026",
-//     venue: "Singapore | Singapore City"
-//   },
-//   {
-//     field: "n",
-//     title: "World Summit on Biologics, Biosimilars & Biopharmaceuticals",
-//     shortName: "Biosimilars-2026",
-//     date: "Oct 22-23 | 2026",
-//     venue: "Singapore | Singapore City"
-//   },
-  
-//   // NURSING
-//     {
-//     field: "nursing",
-//     title: "World summit on Nursing & Nurse Practices",
-//     shortName: "NURSESUMMIT-2026",
-//     date: "Nov 19-20 | 2026",
-//     venue: "Dubai | UAE"
-//   },
-//   {
-//     field: "NURSING",
-//     title: "International Conference on Critical Care & Emergency Nursing",
-//     shortName: "Critical Care-2026",
-//     date: "Nov 19-20 | 2026",
-//     venue: "Dubai | UAE"
-//   },
-//   {
-//     field: "Digi",
-//     title: "Global Digital Health, AI & Nursing Informatics Convlave",
-//     shortName: "Nursing Informative-2026",
-//     date: "Nov 19-20 | 2026",
-//     venue: "Dubai | UAE"
-
-//   }
-// ];
-
-// const AllConferences = () => {
-//   return (
-//     <div className="conferences-container">
-// <header className="conferences-header">
-//   <h1>HELIX CONFERENCES - 2026</h1>
-// </header>
-
-      
-//       <div className="cards-container">
-//         {conferenceData.map((conference, index) => (
-//           <div key={index} className="conference-card">
-//             <div className="card-image">
-//               <img 
-//                 src={fieldImages[conference.field] || fieldImages["MEDICAL"]} 
-//                 alt={conference.field}
-//                 onError={(e) => {
-//                   e.target.src = "https://images.unsplash.com/photo-1511578314322-379afb476865?w=400&h=250&fit=crop";
-//                 }}
-//               />
-//               <div className="image-overlay"></div>
-//               <div className="date-badge">{conference.date}</div>
-//             </div>
-            
-//             <div className="card-content">
-//               <h3 className="conference-title">{conference.title}</h3>
-              
-//               <div className="card-details">
-//                 <div className="detail-item">
-//                   <span className="detail-icon">📅</span>
-//                   <span className="detail-value">{conference.date}</span>
-//                 </div>
-                
-//                 <div className="detail-item">
-//                   <span className="detail-icon">📍</span>
-//                   <span className="detail-value">{conference.venue}</span>
-//                 </div>
-//               </div>
-              
-//               <div className="card-footer">
-//                 {/* <span className="field-badge">{conference.field}</span> */}
-//                 {/* <button className="learn-more-btn">
-//                   Learn More →
-//                 </button> */}
-//               </div>
-//             </div>
-//           </div>
-//         ))}
-//       </div>
-//     </div>
-//   );
-// };
-
-// export default AllConferences;
 import React from 'react';
 import './AllConferences.css';
+import SEO from '../components/SEO';
 
 // Image URLs for each field
 const fieldImages = {
@@ -269,24 +42,24 @@ const conferenceData = [
   {
     field: "tech",
     title: "World Quantam Technology Summit",
-    shortName: "QUANTUMTECH-2026",
-    date: "Sep 24-25 | 2026",
+    shortName: "QUANTUMTECH-2027",
+    date: "Feb 22-23 | 2027",
     venue: "Osaka | Japan",
     link: "https://quantumtech.helixconferences.com/"
   },
   {
     field: "SCIENCE & TECHNOLOGY",
     title: "Zero-Trust Security & AI Defense Forum",
-    shortName: "ZEROTRUSTAI-2026",
-    date: "Sep 24-25 | 2026",
+    shortName: "ZEROTRUSTAI-2027",
+    date: "Feb 22-23 | 2027",
     venue: "Osaka | Japan",
         link: "https://zerotrust-ai.helixconferences.com/"
   },
   {
     field: "e",
     title: "Smart Materials, Nanotech & Advanced Manufacturing Congress",
-    shortName: "SMARTMATERIALS-2026",
-    date: "Sep 24-25 | 2026",
+    shortName: "SMARTMATERIALS-2027",
+    date: "Feb 22-23 | 2027",
     venue: "Osaka | Japan",
         link: "https://smartmaterials.helixconferences.com/"
   },
@@ -294,77 +67,77 @@ const conferenceData = [
     {
     field: "energy",
     title: "Advanced Materials & Clean Energy Forum",
-    shortName: "MATENERGY-2026",
-    date: "Sep 24-25 | 2026",
+    shortName: "MATENERGY-2027",
+    date: "Feb 22-23 | 2027",
     venue: "Osaka | Japan",
         link: "https://advancedmaterials.helixconferences.com/"
   },
 // Pharmatech
   {
     field: "bio",
-    title: " Advanced Pharmaceutical Sciences Forum",
-    shortName: "PHARMTECH-2026",
-    date: "Oct 22-23 | 2026",
-    venue: "Singapore | Singapore City",
+    title: "Advanced Pharmaceutical Sciences Forum",
+    shortName: "PHARMATECH-2027",
+    date: "Mar 22-23 | 2027",
+    venue: "Singapore | Singapore",
     link: "https://pharmatech.helixconferences.com/"
   },
   {
     field: "ee",
     title: "AI Drug Discovery Conclave",
-    shortName: "AIDRUG-2026",
-    date: "Oct 22-23 | 2026",
-    venue: "Singapore | Singapore City",
+    shortName: "AIDRUG-2027",
+    date: "Mar 22-23 | 2027",
+    venue: "Singapore | Singapore",
      link:"https://drugdiscovery.helixconferences.com/"
   },
   {
     field: "n",
     title: "Cell & Gene Therapy Manufacturing Summit",
-    shortName: "CELLGENE-2026",
-    date: "Oct 22-23 | 2026",
-    venue: "Singapore | Singapore City",
+    shortName: "CELLGENE-2027",
+    date: "Mar 22-23 | 2027",
+    venue: "Singapore | Singapore",
          link:"https://cellgene.helixconferences.com/"
     
   },
   // 4
    {
     field: "pharma-access",
-    title: "Real-World Evidence & Pharma Access Forum",
-    shortName: "PHARMACCESS-2026",
-    date: "Oct 22-23 | 2026",
-    venue: "Singapore | Singapore City",
+    title: "Pharmaceutical Access & Policy Summit",
+    shortName: "PHARMACCESS-2027",
+    date: "Mar 22-23 | 2027",
+    venue: "Singapore | Singapore",
     link:"https://pharma.helixconferences.com/"
   },
 // Nursing
   {
     field: "nursing",
     title: "Nursing & Nurse Practices Conclave",
-    shortName: "NURSESUMMIT-2026",
-    date: "Nov 19-20 | 2026",
+    shortName: "NURSESUMMIT-2027",
+    date: "Aug 23-24 | 2027",
     venue: "Dubai | UAE",
       link:"https://nursesummit.helixconferences.com/"
   },
   {
     field: "NURSING",
-    title: "AI & Digital Nursing Forum",
-    shortName: "AINURSE-2026",
-    date: "Nov 19-20 | 2026",
+    title: "AI in Nursing Practice & Leadership Forum",
+    shortName: "AINURSE-2027",
+    date: "Aug 23-24 | 2027",
     venue: "Dubai | UAE",
       link:"https://nursing.helixconferences.com/"
   },
   {
     field: "Digi",
-    title: "Critical & Emergency Care Summit",
-    shortName: "ER-SUMMIT-2026",
-    date: "Nov 19-20 | 2026",
+    title: "Emergency Response & Critical Care Summit",
+    shortName: "ER-SUMMIT-2027",
+    date: "Aug 23-24 | 2027",
     venue: "Dubai | UAE",
       link:"https://criticalcare.helixconferences.com/"
   },
   // 4
     {
     field: "nursing-lead",
-    title: "Nursing Leadership & Workforce Excellence Congress",
-    shortName: "ER-SUMMIT-2026",
-    date: "Nov 19-20 | 2026",
+    title: "Nursing Leadership & Workforce Excellence Summit",
+    shortName: "NURSELEAD-2027",
+    date: "Aug 23-24 | 2027",
     venue: "Dubai | UAE",
       link:"https://nursingleadership.helixconferences.com/"
   }
@@ -493,12 +266,19 @@ const conferenceData1 = [
 const AllConferences = () => {
   return (
     <div className="conferences-container">
-
+      <SEO
+        title="International Conferences 2027 | Helix Conferences"
+        description="Explore 25 international conferences across science and technology, pharma, food and agriculture, medical sciences, life sciences and nursing, with dates and venues for 2027."
+        keywords="international conferences 2027, scientific conferences, technology summits, pharma conferences, food science conferences, medical conferences, life sciences conferences, nursing conferences"
+        url="https://helixconferences.com/conferences"
+        canonical="https://helixconferences.com/conferences"
+        image="https://helixconferences.com/social-preview.jpg"
+      />
       <header className="conferences-header">
-        <h1>HELIX CONFERENCES</h1>
+        <h1>International Conferences 2027</h1>
       </header>
-    <h2 className="text-center text-3xl font-semibold text-gray-700 mb-8">
-        Helix Conferences - 2026
+      <h2 className="text-center text-3xl font-semibold text-gray-700 mb-8">
+        Science, Pharma & Nursing Conferences
       </h2>
       <div className="cards-container">
         {conferenceData.map((conference, index) => (
@@ -550,7 +330,7 @@ const AllConferences = () => {
       <br></br>
       <br></br>
        <h2 className="text-center text-4xl font-semibold text-gray-700 mb-8">
-        Helix Conferences - 2027
+        Food, Medical & Life Sciences Conferences
       </h2>
       <div className="cards-container">
         {conferenceData1.map((conference, index) => (
