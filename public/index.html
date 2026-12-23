@@ -55,7 +55,6 @@
     <title>Helix Conferences | Global Scientific Events</title>
   </head>
   <body class="bg-black">
-    <h1 style="display:none;">International Scientific, Medical & Technology Conferences</h1>
     <noscript>You need to enable JavaScript to run this app.</noscript>
     <div id="root"></div>
     <script type="text/javascript">
@@ -63,9 +62,6 @@
       var originalTitle = document.title;
       Tawk_API.onLoad = function() { document.title = originalTitle; };
       Tawk_API.onChatMessageVisitor = function() { document.title = originalTitle; };
-      setInterval(function () {
-        if (document.title !== originalTitle) document.title = originalTitle;
-      }, 500);
       (function(){
         var s1 = document.createElement("script"),
             s0 = document.getElementsByTagName("script")[0];
