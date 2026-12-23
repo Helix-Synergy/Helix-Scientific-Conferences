@@ -1,6 +1,7 @@
 import React from 'react';
  import { motion } from 'framer-motion';
- import './QuantumGallery.css'; // Make sure this CSS file exists
+ import './QuantumGallery.css';
+import SEO from '../SEO';
  
 
  const QuantumGallery = () => {
@@ -48,7 +49,15 @@ import React from 'react';
 
   return (
   <div className="coming-soon-container-3d">
-  <motion.div
+  <SEO
+    title="Gallery | Helix Conferences"
+    description="Explore highlights and memorable moments from Helix Conferences, international scientific meetings, summits, workshops and professional events."
+    keywords="Helix Conferences gallery, conference photos, scientific event highlights, international conference gallery"
+    url="https://helixconferences.com/gallery"
+    canonical="https://helixconferences.com/gallery"
+    image="https://helixconferences.com/social-preview.jpg"
+  />
+  <motion.h1
   className="coming-soon-text-wrapper"
   variants={containerVariants}
   initial="hidden"
@@ -87,7 +96,7 @@ import React from 'react';
   <motion.span className="coming-soon-word-3d" variants={textVariants}>
   N
   </motion.span>
-  </motion.div>
+  </motion.h1>
  
 
   <motion.p
