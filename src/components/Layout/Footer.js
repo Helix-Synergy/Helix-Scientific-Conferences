@@ -537,7 +537,7 @@ function Footer() {
               <p className="mb-4 md:mb-0 text-center">
                 Copyright © {new Date().getFullYear()}{" "}
                 <Link
-                  to="/Conferences"
+                  to="/conferences"
                   className="
                     hover:opacity-80 transition-opacity duration-200
                     text-transparent font-semibold

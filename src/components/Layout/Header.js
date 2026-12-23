@@ -564,7 +564,7 @@ function Header() {
 
             <motion.div variants={mobileMenuItemVariants} className="w-full">
               <NavLink
-                to="/Conferences"
+                to="/conferences"
                 className={mobileNavLinkClasses("/conferences")}
                 onClick={() => setIsMobileMenuOpen(false)}
                 onMouseEnter={handleLinkMouseEnter}
