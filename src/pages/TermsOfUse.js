@@ -1,5 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
+import SEO from '../components/SEO';
 
 const TermsOfUse = () => {
   const pageVariants = {
@@ -14,6 +15,14 @@ const TermsOfUse = () => {
       initial="hidden"
       animate="visible"
     >
+      <SEO
+        title="Terms of Use | Helix Conferences"
+        description="Review the terms governing access to the Helix Conferences website, online services, event information and registration-related content."
+        keywords="Helix Conferences terms of use, website terms, event terms, user obligations, online services"
+        url="https://helixconferences.com/terms-of-use"
+        canonical="https://helixconferences.com/terms-of-use"
+        image="https://helixconferences.com/social-preview.jpg"
+      />
       <div className="w-full max-w-4xl bg-white p-8 md:p-12 rounded-xl shadow-lg">
         <h1 className="text-4xl md:text-5xl font-bold mb-2 text-[#2d3748]">Terms of Use</h1>
         <p className="text-sm text-[#718096] mb-8 pb-4 border-b border-gray-200">
