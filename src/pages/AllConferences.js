@@ -1,5 +1,6 @@
-// import React from 'react';
+import React from 'react';
 // import './AllConferences.css';
+import SEO from '../components/SEO';
 
 // // Image URLs for each field (you can replace these with actual images)
 // const fieldImages = {
@@ -493,12 +494,19 @@ const conferenceData1 = [
 const AllConferences = () => {
   return (
     <div className="conferences-container">
-
+      <SEO
+        title="International Conferences 2027 | Helix Conferences"
+        description="Explore 25 international conferences across science and technology, pharma, food and agriculture, medical sciences, life sciences and nursing, with dates and venues for 2027."
+        keywords="international conferences 2027, scientific conferences, technology summits, pharma conferences, food science conferences, medical conferences, life sciences conferences, nursing conferences"
+        url="https://helixconferences.com/conferences"
+        canonical="https://helixconferences.com/conferences"
+        image="https://helixconferences.com/social-preview.jpg"
+      />
       <header className="conferences-header">
-        <h1>HELIX CONFERENCES</h1>
+        <h1>International Conferences 2027</h1>
       </header>
-    <h2 className="text-center text-3xl font-semibold text-gray-700 mb-8">
-        Additional 2027 Conferences
+      <h2 className="text-center text-3xl font-semibold text-gray-700 mb-8">
+        Science, Pharma & Nursing Conferences
       </h2>
       <div className="cards-container">
         {conferenceData.map((conference, index) => (
@@ -550,7 +558,7 @@ const AllConferences = () => {
       <br></br>
       <br></br>
        <h2 className="text-center text-4xl font-semibold text-gray-700 mb-8">
-        Helix Conferences - 2027
+        Food, Medical & Life Sciences Conferences
       </h2>
       <div className="cards-container">
         {conferenceData1.map((conference, index) => (
