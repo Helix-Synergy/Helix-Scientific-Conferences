@@ -13,7 +13,7 @@ import Testimonials from "./pages/Testimonials";
 import Blog from "./pages/Blog";
 import Journals from "./pages/Journals";
 import Contact from "./pages/Contact";
-import BuyATicket from "./pages/RegistrationPage";
+import BuyATicket from "./pages/BuyATicket";
 import Committees from "./pages/Committees";
 import Speakers from "./pages/Speakers";
 import Schedule from "./pages/Schedule";
