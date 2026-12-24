@@ -469,7 +469,7 @@ import ARM2025 from "../assets/images/Webinar/ARM_2025.jpg";
 //     year: 2026
 //   },
 //   {
-//     title: "International Conference on Applied Lifesciences",
+//     title: "International Conference on Applied Life Sciences",
 //     code: "BIOCON-2026",
 //     date: "Jun 29-30, 2027",
 //   type: "Conference",
@@ -627,7 +627,7 @@ const WebinarsData = [
   // MEDICAL (May 24-25, 2027)
   {
     title: "Advanced Medical Practices Conclave",
-    code: "MEDICLAVE 2027",
+    code: "MEDICLAVE-2027",
     date: "May 24-25, 2027",
     type: "Conference",
     link: "https://mediclave.helixconferences.com/",
@@ -663,7 +663,7 @@ const WebinarsData = [
 
   // LIFE SCIENCES (Jun 29-30, 2027)
   {
-    title: "International Conference on Applied Lifesciences",
+    title: "International Conference on Applied Life Sciences",
     code: "BIOCON-2027",
     date: "Jun 29-30, 2027",
     type: "Conference",
