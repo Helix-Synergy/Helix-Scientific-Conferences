@@ -2,41 +2,41 @@
 // import { motion } from 'framer-motion';
 
 // // Import images from your assets folder as per the provided image names
-// import Aerotech2026 from '../assets/images/Webinar/Aerotech_2026.jpg';
-// import AIR2025 from '../assets/images/Webinar/AIR_2025.jpg'; // Note: Used for AIR - 2026 also, ensure this is intentional
-// import AR2026 from '../assets/images/Webinar/AR_2026.jpg';
-// import Battery2026 from '../assets/images/Webinar/Battery_2026.jpg';
-// import Bigdata2026 from '../assets/images/Webinar/Bigdata_2026.jpg';
-// import Bioelectronics2026 from '../assets/images/Webinar/Bioelectronics_2026.jpg';
-// import Biofuel2026 from '../assets/images/Webinar/Biofuel_2026.jpeg';
-// import Biomechanics2026 from '../assets/images/Webinar/Biomechanics_2026.jpg';
-// import Blockchain2026 from '../assets/images/Webinar/Blockchain_2026.jpg'; // This image will now be correctly associated
-// import Cloud2026 from '../assets/images/Webinar/Cloud_2026.jpg';
-// import Cyber2026 from '../assets/images/Webinar/Cyber_2026.jpg';
-// import DataAnalytics2026 from '../assets/images/Webinar/Data Analytics_2026.jpg';
-// import Fermentation2026 from '../assets/images/Webinar/Fermentation_2026.jpg';
-// import Food2026 from '../assets/images/Webinar/Food_2026.jpg';
-// import Gene2026 from '../assets/images/Webinar/GENE-2026.jpg';
-// import Genomics2026 from '../assets/images/Webinar/Genomics_2026.jpg';
-// import GPS2026 from '../assets/images/Webinar/GPS_2026.jpg';
-// import Green2026 from '../assets/images/Webinar/Green_2026.jpg';
-// import Hydrogen2026 from '../assets/images/Webinar/Hydrogen_2026.jpg';
-// import IBS2026 from '../assets/images/Webinar/IBS_2026.jpg';
-// import IGC2026 from '../assets/images/Webinar/IGC_2026.jpg';
-// import Immuno2026 from '../assets/images/Webinar/Immuno_2026.jpg';
-// import MachineLearning2026 from '../assets/images/Webinar/Machine_Learning_2026.jpg';
-// import Meta2026 from '../assets/images/Webinar/META_2026.jpg';
-// import Nano2026 from '../assets/images/Webinar/Nano_2026.jpg'; // Note: Used for NEST - 2026, ensure this is intentional
-// import NEST2025 from '../assets/images/Webinar/NEST_2025.jpg'; // Note: Original NEST image, now used for "World Nano Summit" in 2026
-// import Quantum2026 from '../assets/images/Webinar/Quantum_2026.jpg';
-// import Renewable2026 from '../assets/images/Webinar/Renewable_2026.jpg';
-// import STEM2026 from '../assets/images/Webinar/STEM_2026.jpg';
-// import Vaccine2026 from '../assets/images/Webinar/Vaccine_2026.jpg';
+// import Aerotech2026 from '../assets/images/Webinar/Aerotech_2026.webp';
+// import AIR2025 from '../assets/images/Webinar/AIR_2025.webp'; // Note: Used for AIR - 2026 also, ensure this is intentional
+// import AR2026 from '../assets/images/Webinar/AR_2026.webp';
+// import Battery2026 from '../assets/images/Webinar/Battery_2026.webp';
+// import Bigdata2026 from '../assets/images/Webinar/Bigdata_2026.webp';
+// import Bioelectronics2026 from '../assets/images/Webinar/Bioelectronics_2026.webp';
+// import Biofuel2026 from '../assets/images/Webinar/Biofuel_2026.webp';
+// import Biomechanics2026 from '../assets/images/Webinar/Biomechanics_2026.webp';
+// import Blockchain2026 from '../assets/images/Webinar/Blockchain_2026.webp'; // This image will now be correctly associated
+// import Cloud2026 from '../assets/images/Webinar/Cloud_2026.webp';
+// import Cyber2026 from '../assets/images/Webinar/Cyber_2026.webp';
+// import DataAnalytics2026 from '../assets/images/Webinar/Data Analytics_2026.webp';
+// import Fermentation2026 from '../assets/images/Webinar/Fermentation_2026.webp';
+// import Food2026 from '../assets/images/Webinar/Food_2026.webp';
+// import Gene2026 from '../assets/images/Webinar/GENE-2026.webp';
+// import Genomics2026 from '../assets/images/Webinar/Genomics_2026.webp';
+// import GPS2026 from '../assets/images/Webinar/GPS_2026.webp';
+// import Green2026 from '../assets/images/Webinar/Green_2026.webp';
+// import Hydrogen2026 from '../assets/images/Webinar/Hydrogen_2026.webp';
+// import IBS2026 from '../assets/images/Webinar/IBS_2026.webp';
+// import IGC2026 from '../assets/images/Webinar/IGC_2026.webp';
+// import Immuno2026 from '../assets/images/Webinar/Immuno_2026.webp';
+// import MachineLearning2026 from '../assets/images/Webinar/Machine_Learning_2026.webp';
+// import Meta2026 from '../assets/images/Webinar/META_2026.webp';
+// import Nano2026 from '../assets/images/Webinar/Nano_2026.webp'; // Note: Used for NEST - 2026, ensure this is intentional
+// import NEST2025 from '../assets/images/Webinar/NEST_2025.webp'; // Note: Original NEST image, now used for "World Nano Summit" in 2026
+// import Quantum2026 from '../assets/images/Webinar/Quantum_2026.webp';
+// import Renewable2026 from '../assets/images/Webinar/Renewable_2026.webp';
+// import STEM2026 from '../assets/images/Webinar/STEM_2026.webp';
+// import Vaccine2026 from '../assets/images/Webinar/Vaccine_2026.webp';
 
-// import IDOM2025 from '../assets/images/Webinar/IDOM_2025.jpg';
-// import GENT2025 from '../assets/images/Webinar/GENT_2025.jpeg';
-// import Ican2025 from '../assets/images/Webinar/Ican_2025.jpg';
-// import ARM2025 from '../assets/images/Webinar/ARM_2025.jpg';
+// import IDOM2025 from '../assets/images/Webinar/IDOM_2025.webp';
+// import GENT2025 from '../assets/images/Webinar/GENT_2025.webp';
+// import Ican2025 from '../assets/images/Webinar/Ican_2025.webp';
+// import ARM2025 from '../assets/images/Webinar/ARM_2025.webp';
 
 // const WebinarsData = [
 //   // 2025 webinars
@@ -81,7 +81,7 @@
 //     code: "WEST-2025", // Consistent hyphenation
 //     date: "Aug 22, 2025",
 //     type: "webinar",
-//     image: "https://women.helixconferences.com/static/media/about_img.67ed4ac21add9f07bf21.jpg",
+//     image: "https://women.helixconferences.com/static/media/about_img.67ed4ac21add9f07bf21.webp",
 //     link: "https://women.helixconferences.com/",
 //     year: 2025
 //   },
@@ -417,7 +417,7 @@ import ARM2025 from "../assets/images/Webinar/ARM_2025.jpg";
 //   {
 //     title: " Food, Agriculture & Environmental Sciences Forum",
 //     code: "FOODMEET-2026",
-//     date: "Apr 23-24, 2026",
+//     date: "Apr 26-27, 2027",
 //     type: "Conference",
 //     // image: Foodmeet_2026,
 //     link: "https://foodmeet.helixconferences.com/",
@@ -426,7 +426,7 @@ import ARM2025 from "../assets/images/Webinar/ARM_2025.jpg";
 //   {
 //     title: "Advanced Medical Practices Conclave",
 //     code: "MEDICLAVE 2026",
-//     date: "May 21-22, 2026",
+//     date: "May 24-25, 2027",
 //    type: "Conference",
 //     // image: MEDICLAVE_2025,
 //     link: "https://mediclave.helixconferences.com/",
@@ -455,7 +455,7 @@ import ARM2025 from "../assets/images/Webinar/ARM_2025.jpg";
 //     code: "Precision Medicine-2026",
 //     date: "May 21-22, 2026",
 //     type: "Conference",
-//     image: "https://wallpaperaccess.com/full/3275630.jpg",
+//     image: "https://wallpaperaccess.com/full/3275630.webp",
 //     link: "",
 //     year: 2026
 //   },
@@ -469,9 +469,9 @@ import ARM2025 from "../assets/images/Webinar/ARM_2025.jpg";
 //     year: 2026
 //   },
 //   {
-//     title: "International Conference on Applied Lifesciences",
+//     title: "International Conference on Applied Life Sciences",
 //     code: "BIOCON-2026",
-//     date: "Jun 25-26, 2026",
+//     date: "Jun 29-30, 2027",
 //   type: "Conference",
 //     // image: Biocon_2025,
 //     link: "https://biocon.helixconferences.com/",
@@ -491,14 +491,14 @@ import ARM2025 from "../assets/images/Webinar/ARM_2025.jpg";
 //     code: "Biosol -2026",
 //     date: "Jun 25-26, 2026",
 //    type: "Conference",
-//     image: "https://wallpapercave.com/wp/wp9283244.jpg",
+//     image: "https://wallpapercave.com/wp/wp9283244.webp",
 //     link: "",
 //     year: 2026
 //   },
 //   {
 //     title: "World Science & Technology Summit",
 //     code: "QUANTUMTECH-2026",
-//     date: "Sep 24-25, 2026",
+//     date: "Oct 22-23, 2026",
 //   type: "Conference",
 //     // image: Techmatics_2026,
 //     link: "https://techmatics.helixconferences.com/",
@@ -507,7 +507,7 @@ import ARM2025 from "../assets/images/Webinar/ARM_2025.jpg";
 //   {
 //     title: "International conference on Quantum Computing & Information Science",
 //     code: "Quantum Computing-2026",
-//     date: "Sep 24-25, 2026",
+//     date: "Oct 22-23, 2026",
 //   type: "Conference",
 //     image:"https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?w=400&h=250&fit=crop",
 //     link: "",
@@ -516,9 +516,9 @@ import ARM2025 from "../assets/images/Webinar/ARM_2025.jpg";
 //   {
 //     title: "World Summit on Engineering, Energy & Applied Technologies",
 //     code: "EAT-2026",
-//     date: "Sep 24-25, 2026",
+//     date: "Oct 22-23, 2026",
 //   type: "Conference",
-//     image:"https://wallpaperaccess.com/full/3310619.jpg",
+//     image:"https://wallpaperaccess.com/full/3310619.webp",
 //     link: "",
 //     year: 2026
 //   },
@@ -536,7 +536,7 @@ import ARM2025 from "../assets/images/Webinar/ARM_2025.jpg";
 //     code: "Drugs-2026",
 //     date: "Oct 22-23, 2026",
 //     type: "Conference",
-//     image: "https://www.idbs.com/wp-content/uploads/2024/01/BL_Blog_Feature_Image_PR_9_Webpage_2048x1152.png",
+//     image: "https://www.idbs.com/wp-content/uploads/2024/01/BL_Blog_Feature_Image_PR_9_Webpage_2048x1152.webp",
 //     link: "",
 //     year: 2026
 //   },
@@ -578,268 +578,232 @@ import ARM2025 from "../assets/images/Webinar/ARM_2025.jpg";
 //   }
 // ];
 const WebinarsData = [
-  // 1
+  // FOOD & AGRI (Apr 26-27, 2027)
   {
-    title: " Food, Agriculture & Environmental Sciences Forumeeeeeeee",
-    code: "FOODMEET-2026",
-    date: "Apr 23-24, 2026",
+    title: "Food, Agriculture & Environmental Sciences Forum",
+    code: "FOODMEET-2027",
+    date: "Apr 26-27, 2027",
     type: "Conference",
-    // image: Foodmeet_2026,
     link: "https://foodmeet.helixconferences.com/",
-    year: 2026,
+    year: 2027,
   },
-  // 2
-  {
-    title: " Advanced Medical Practices Conclave",
-    code: "MEDICLAVE 2026",
-    date: "May 21-22, 2026",
-    type: "Conference",
-    // image: MEDICLAVE_2025,
-    link: "https://mediclave.helixconferences.com/",
-    year: 2026,
-  },
-  // 3
-  {
-    title: "International Conference on Applied Lifesciences",
-    code: "BIOCON-2026",
-    date: "Jun 25-26, 2026",
-    type: "Conference",
-    // image: Biocon_2025,
-    link: "https://biocon.helixconferences.com/",
-    year: 2026,
-  },
-  // 4
-  {
-    title: "World Quantam Technology Summit",
-    code: "QUANTUMTECH-2026",
-    date: "Sep 24-25, 2026",
-    type: "Conference",
-    // image: Techmatics_2026,
-    link: "https://techmatics.helixconferences.com/",
-    year: 2026,
-  },
-  // 5
-  {
-
-    title: " Advanced Pharmaceutical Sciences Forum",
-    code: "PHARMTECH-2026",
-    date: "Oct 22-23, 2026",
-    type: "Conference",
-    // image: Pharmatech_2025,
-    link: "https://pharmatech.helixconferences.com/",
-    year: 2026,
-  },
-  // 6
-  {
-    title: "Nursing & Nurse Practices Conclave",
-    code: "NURSESUMMIT-2026",
-    date: "Nov 19-20, 2026",
-    type: "Conference",
-    // image: Nursing,
-    link: "",
-    year: 2026,
-  },
-  // 7
-
-  // Additional Hybrid Items (converted)
   {
     title: "Food Microbiome Summit",
-    code: "FOODMICRO-2026",
-    date: "Apr 23-24, 2026",
+    code: "FOODMICRO-2027",
+    date: "Apr 26-27, 2027",
     type: "Conference",
-    image:
-      "https://images.unsplash.com/photo-1490818387583-1baba5e638af?w=400&h=250&fit=crop",
+    image: "https://images.unsplash.com/photo-1490818387583-1baba5e638af?w=400&h=250&fit=crop",
     link: "",
-    year: 2026,
+    year: 2027,
   },
-  // 8
   {
     title: "Regenerative AgriTech Forum",
-    code: "AGRIREGEN-2026",
-    date: "Apr 23-24, 2026",
+    code: "AGRIREGEN-2027",
+    date: "Apr 26-27, 2027",
     type: "Conference",
-    image:
-      "https://tse4.mm.bing.net/th/id/OIP.o0uJsoIlV3JTZo9K6qEDrQHaE7?pid=Api&P=0&h=180",
+    image: "https://tse4.mm.bing.net/th/id/OIP.o0uJsoIlV3JTZo9K6qEDrQHaE7?pid=Api&P=0&h=180",
     link: "",
-    year: 2026,
+    year: 2027,
   },
-  // 9
   {
     title: "Future FoodTech Expo",
-    code: "FOODTECH-2026",
-    date: "Apr 23-24, 2026",
+    code: "FOODTECH-2027",
+    date: "Apr 26-27, 2027",
     type: "Conference",
-    image: "https://images.yourstory.com/cs/wordpress/2016/03/foodtech.jpg",
+    image: "https://images.yourstory.com/cs/wordpress/2016/03/foodtech.webp",
     link: "",
-    year: 2026,
+    year: 2027,
   },
-  // 10
   {
     title: "Millets & Climate-Resilient Agriculture Summit",
-    code: "MILLETS-2026",
-    date: "Apr 23-24, 2026",
+    code: "MILLETS-2027",
+    date: "Apr 26-27, 2027",
     type: "Conference",
-    image: "https://www.zettafarms.com/wp-content/uploads/2024/01/blog-7.jpg",
+    image: "https://www.zettafarms.com/wp-content/uploads/2024/01/blog-7.webp",
     link: "",
-    year: 2026,
+    year: 2027,
   },
-  // 11
+
+  // MEDICAL (May 24-25, 2027)
+  {
+    title: "Advanced Medical Practices Conclave",
+    code: "MEDICLAVE-2027",
+    date: "May 24-25, 2027",
+    type: "Conference",
+    link: "https://mediclave.helixconferences.com/",
+    year: 2027,
+  },
   {
     title: "Digital Pathology & AI Diagnostics Congress",
-    code: "DIGIPATH-2026",
-    date: "May 21-22, 2026",
+    code: "DIGIPATH-2027",
+    date: "May 24-25, 2027",
     type: "Conference",
-    image: "https://wallpaperaccess.com/full/3275630.jpg",
+    image: "https://wallpaperaccess.com/full/3275630.webp",
     link: "",
-    year: 2026,
+    year: 2027,
   },
-  // 12
   {
     title: "Precision Medicine Summit",
-    code: "PRECISIONMEDICINE-2026",
-    date: "May 21-22, 2026",
+    code: "PRECISIONMEDICINE-2027",
+    date: "May 24-25, 2027",
     type: "Conference",
-    image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3nI_IzMZq_xlIE_a6wrgFbWYjhWiIzEtROw&s",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3nI_IzMZq_xlIE_a6wrgFbWYjhWiIzEtROw&s",
     link: "",
-    year: 2026,
+    year: 2027,
   },
-  // 13
   {
     title: "Aesthetic Medicine & Cosmetic Innovation Summit",
-    code: "AESTHETICA-2026",
-    date: "May 21-22, 2026",
+    code: "AESTHETICA-2027",
+    date: "May 24-25, 2027",
     type: "Conference",
-    image:
-      "https://cdn.pixabay.com/photo/2023/10/01/14/40/medicine-8287535_1280.jpg",
+    image: "https://cdn.pixabay.com/photo/2023/10/01/14/40/medicine-8287535_1280.webp",
     link: "",
-    year: 2026,
+    year: 2027,
   },
-  // 14
+
+  // LIFE SCIENCES (Jun 29-30, 2027)
+  {
+    title: "International Conference on Applied Life Sciences",
+    code: "BIOCON-2027",
+    date: "Jun 29-30, 2027",
+    type: "Conference",
+    link: "https://biocon.helixconferences.com/",
+    year: 2027,
+  },
   {
     title: "International Synthetic Biology & Bioengineering Forum",
-    code: "SYNBIO-2026",
-    date: "Jun 25-26, 2026",
+    code: "SYNBIO-2027",
+    date: "Jun 29-30, 2027",
     type: "Conference",
-    image:
-      "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=400&h=250&fit=crop",
+    image: "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=400&h=250&fit=crop",
     link: "",
-    year: 2026,
+    year: 2027,
   },
-  // 15
   {
     title: "Microbiome Therapeutics Summit",
-    code: "MICROBIOME-2026",
-    date: "Jun 25-26, 2026",
+    code: "MICROBIOME-2027",
+    date: "Jun 29-30, 2027",
     type: "Conference",
-    image: "https://wallpapercave.com/wp/wp9283244.jpg",
+    image: "https://wallpapercave.com/wp/wp9283244.webp",
     link: "",
-    year: 2026,
+    year: 2027,
   },
-  // 16
   {
     title: "International Rare Disease & Orphan Drug Congress",
-    code: "RAREDISEASE-2026",
-    date: "Jun 25-26, 2026",
+    code: "RAREDISEASE-2027",
+    date: "Jun 29-30, 2027",
     type: "Conference",
-    image:
-      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTp1rD-4ayjUib1DET_1b2JFcmxrb6ZUcSHkQ&s",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTp1rD-4ayjUib1DET_1b2JFcmxrb6ZUcSHkQ&s",
     link: "",
-    year: 2026,
+    year: 2027,
   },
-  // 17
+
+  // SCIENCE & TECHNOLOGY (Feb 22-23, 2027)
+  {
+    title: "World Quantum Technology Summit",
+    code: "QUANTUMTECH-2027",
+    date: "Feb 22-23, 2027",
+    type: "Conference",
+    link: "https://techmatics.helixconferences.com/",
+    year: 2027,
+  },
   {
     title: "Zero-Trust Security & AI Defense Forum",
-    code: "ZEROTRUSTAI-2026",
-    date: "Sep 24-25, 2026",
+    code: "ZEROTRUSTAI-2027",
+    date: "Feb 22-23, 2027",
     type: "Conference",
-    image:
-      "https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?w=400&h=250&fit=crop",
+    image: "https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?w=400&h=250&fit=crop",
     link: "",
-    year: 2026,
+    year: 2027,
   },
-  // 18
   {
     title: "Smart Materials, Nanotech & Advanced Manufacturing Congress",
-    code: "SMARTMATERIALS-2026",
-    date: "Sep 24-25, 2026",
+    code: "SMARTMATERIALS-2027",
+    date: "Feb 22-23, 2027",
     type: "Conference",
-    image: "https://wallpaperaccess.com/full/3310619.jpg",
+    image: "https://wallpaperaccess.com/full/3310619.webp",
     link: "",
-    year: 2026,
+    year: 2027,
   },
-  // 19
   {
     title: "Advanced Materials & Clean Energy Forum",
-    code: "MATENERGY-2026",
-    date: "Sep 24-25, 2026",
+    code: "MATENERGY-2027",
+    date: "Feb 22-23, 2027",
     type: "Conference",
-    image: "https://sdg.iisd.org/wp-content/uploads/2023/08/cg642.jpg",
+    image: "https://sdg.iisd.org/wp-content/uploads/2023/08/cg642.webp",
     link: "",
-    year: 2026,
+    year: 2027,
   },
-  // 20
+
+  // PHARMA (Mar 22-23, 2027)
+  {
+    title: "Advanced Pharmaceutical Sciences Forum",
+    code: "PHARMATECH-2027",
+    date: "Mar 22-23, 2027",
+    type: "Conference",
+    link: "https://pharmatech.helixconferences.com/",
+    year: 2027,
+  },
   {
     title: "AI Drug Discovery Conclave",
-    code: "AIDRUG-2026",
-    date: "Oct 22-23, 2026",
+    code: "AIDRUG-2027",
+    date: "Mar 22-23, 2027",
     type: "Conference",
-    image:
-      "https://www.idbs.com/wp-content/uploads/2024/01/BL_Blog_Feature_Image_PR_9_Webpage_2048x1152.png",
+    image: "https://www.idbs.com/wp-content/uploads/2024/01/BL_Blog_Feature_Image_PR_9_Webpage_2048x1152.webp",
     link: "",
-    year: 2026,
+    year: 2027,
   },
-  // 21
   {
     title: "Cell & Gene Therapy Manufacturing Summit",
-    code: "CELLGENE-2026",
-    date: "Oct 22-23, 2026",
+    code: "CELLGENE-2027",
+    date: "Mar 22-23, 2027",
     type: "Conference",
-    image:
-      "https://tse2.mm.bing.net/th/id/OIP.M-gUvAXPG88mKN_9tx2uBAHaEK?pid=Api&P=0&h=180",
+    image: "https://tse2.mm.bing.net/th/id/OIP.M-gUvAXPG88mKN_9tx2uBAHaEK?pid=Api&P=0&h=180",
     link: "",
-    year: 2026,
+    year: 2027,
   },
-  // 22
   {
     title: "Real-World Evidence & Pharma Access Forum",
-    code: "PHARMACCESS-2026",
-    date: "Oct 22-23, 2026",
+    code: "PHARMACCESS-2027",
+    date: "Mar 22-23, 2027",
     type: "Conference",
-    image:
-      "https://tse2.mm.bing.net/th/id/OIP.M-gUvAXPG88mKN_9tx2uBAHaEK?pid=Api&P=0&h=180",
+    image: "https://tse2.mm.bing.net/th/id/OIP.M-gUvAXPG88mKN_9tx2uBAHaEK?pid=Api&P=0&h=180",
     link: "",
-    year: 2026,
+    year: 2027,
   },
-  // 23
+
+  // NURSING (Aug 23-24, 2027)
+  {
+    title: "Nursing & Nurse Practices Conclave",
+    code: "NURSESUMMIT-2027",
+    date: "Aug 23-24, 2027",
+    type: "Conference",
+    link: "",
+    year: 2027,
+  },
   {
     title: "AI & Digital Nursing Forum",
-    code: "AINURSE-2026",
-    date: "Nov 19-20, 2026",
+    code: "AINURSE-2027",
+    date: "Aug 23-24, 2027",
     type: "Conference",
-    // image: Nursing,
     link: "",
-    year: 2026,
+    year: 2027,
   },
-  // 24
   {
     title: "Critical & Emergency Care Summit",
-    code: "ER-SUMMIT-2026",
-    date: "Nov 19-20, 2026",
+    code: "ER-SUMMIT-2027",
+    date: "Aug 23-24, 2027",
     type: "Conference",
-    // image: Nursing,
     link: "",
-    year: 2026,
+    year: 2027,
   },
-  // 25
   {
-    title: "Nursing Leadership & Workforce Excellence Congress  ",
-    code: "NURSELEAD-2026",
-    date: "Nov 19-20, 2026",
+    title: "Nursing Leadership & Workforce Excellence Congress",
+    code: "NURSELEAD-2027",
+    date: "Aug 23-24, 2027",
     type: "Conference",
-    // image: Nursing,
     link: "",
-    year: 2026,
+    year: 2027,
   },
 ];
 

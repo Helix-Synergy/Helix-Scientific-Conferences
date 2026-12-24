@@ -13,7 +13,7 @@ import Testimonials from "./pages/Testimonials";
 import Blog from "./pages/Blog";
 import Journals from "./pages/Journals";
 import Contact from "./pages/Contact";
-import BuyATicket from "./pages/RegistrationPage";
+import BuyATicket from "./pages/BuyATicket";
 import Committees from "./pages/Committees";
 import Speakers from "./pages/Speakers";
 import Schedule from "./pages/Schedule";
@@ -175,7 +175,8 @@ function App() {
             {/* --- Routes for Stripe payment redirects --- */}
             <Route path="/stripe-success" element={<StripeSuccessPage />} />
             <Route path="/stripe-cancel" element={<StripeCancelPage />} />
-<Route path="/registration/:slug" element={<RegistrationForm />} />
+<Route path="/registration" element={<RegistrationForm />} />
+            <Route path="/registration/:slug" element={<RegistrationForm />} />
 
             {/* Catch-all route for 404 Not Found pages */}
             <Route path="*" element={<NotFound />} />
