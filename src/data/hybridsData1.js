@@ -46,7 +46,7 @@
 //     location: "Valencia | Spain",
 //     image: Foodmeet_2026,
 //     link: "https://foodmeet.helixconferences.com/",
-//     type: "Conference",
+//     type: "Hybrid",
 //     year: 2025 // ADD THIS LINE
 //   },
 //   {
@@ -56,7 +56,7 @@
 //     location: "Valencia | Spain",
 //     image: Techmatics_2026,
 //     link: "https://techmatics.helixconferences.com/",
-//     type: "Conference",
+//     type: "Hybrid",
 //     year: 2025 // ADD THIS LINE
 //   },
 //   {
@@ -66,7 +66,7 @@
 //     location: "Valencia | Spain",
 //     image: Pharmatech_2025,
 //     link: "https://pharmatech.helixconferences.com/",
-//     type: "Conference",
+//     type: "Hybrid",
 //     year: 2025 // ADD THIS LINE
 //   },
 //   {
@@ -76,7 +76,7 @@
 //     location: "Valancia | Spain",
 //     image: Biocon_2025,
 //     link: "https://biocon.helixconferences.com/",
-//     type: "Conference",
+//     type: "Hybrid",
 //     year: 2025 // ADD THIS LINE
 //   },
 //   {
@@ -86,7 +86,7 @@
 //     location: "Valancia | Spain",
 //     image: Mediclave_2025,
 //     link: "https://mediclave.helixconferences.com/",
-//     type: "Conference",
+//     type: "Hybrid",
 //     year: 2025 // ADD THIS LINE
 //   },
 //   {
@@ -96,7 +96,7 @@
 //     location: "Valancia | Spain",
 //     image: "https://apollouniversity.edu.in/blog/wp-content/uploads/2025/02/Public-Health.webp",
 //     link: "https://publichealth.helixconferences.com/",
-//     type: "Conference",
+//     type: "Hybrid",
 //     year: 2025 // ADD THIS LINE
 //   },
 
@@ -108,7 +108,7 @@
 //     location: "Singapore City | Singapore",
 //     image: PHARMAMEET_2026,
 //     link: "",
-//     type: "Conference",
+//     type: "Hybrid",
 //     year: 2026 // ADD THIS LINE
 //   },
 //   {
@@ -118,7 +118,7 @@
 //     location: "Singapore City | Singapore",
 //     image: Pharmacy_2026,
 //     link: "",
-//     type: "Conference",
+//     type: "Hybrid",
 //     year: 2026 // ADD THIS LINE
 //   },
 //   {
@@ -128,7 +128,7 @@
 //     location: "Manchester | Uk",
 //     image: Nursing_2026,
 //     link: "",
-//     type: "Conference",
+//     type: "Hybrid",
 //     year: 2026 // ADD THIS LINE
 //   },
 //   {
@@ -138,7 +138,7 @@
 //     location: "Manchester | Uk",
 //     image: Critical_Care_2026,
 //     link: "",
-//     type: "Conference",
+//     type: "Hybrid",
 //     year: 2026 // ADD THIS LINE
 //   },
 //   {
@@ -148,7 +148,7 @@
 //     location: "Manchester | Uk",
 //     image: Critical_Care_2026,
 //     link: "",
-//     type: "Conference",
+//     type: "Hybrid",
 //     year: 2026 // ADD THIS LINE
 //   },
 //   {
@@ -158,7 +158,7 @@
 //     location: "Frankfurt | Germany",
 //     image: Environmental_Chemistry_2026,
 //     link: "",
-//     type: "Conference",
+//     type: "Hybrid",
 //     year: 2026 // ADD THIS LINE
 //   },
 //   {
@@ -168,7 +168,7 @@
 //     location: "Frankfurt | Germany",
 //     image: Biochemistry_2026,
 //     link: "",
-//     type: "Conference",
+//     type: "Hybrid",
 //     year: 2026 // ADD THIS LINE
 //   },
 //   {
@@ -178,7 +178,7 @@
 //     location: "Frankfurt | Germany",
 //     image: ICC_2026,
 //     link: "",
-//     type: "Conference",
+//     type: "Hybrid",
 //     year: 2026 // ADD THIS LINE
 //   },
 //   {
@@ -188,7 +188,7 @@
 //     location: "Edinburgh | Scotland",
 //     image: MEDICLAVE_2025,
 //     link: "",
-//     type: "Conference",
+//     type: "Hybrid",
 //     year: 2026 // ADD THIS LINE
 //   },
 //   {
@@ -198,7 +198,7 @@
 //     location: "Edinburgh | Scotland",
 //     image: Health_Sciences_2026,
 //     link: "",
-//     type: "Conference",
+//     type: "Hybrid",
 //     year: 2026 // ADD THIS LINE
 //   },
 //   {
@@ -208,7 +208,7 @@
 //     location: "Edinburgh | Scotland",
 //     image: Environmental_Medicine_2026,
 //     link: "",
-//     type: "Conference",
+//     type: "Hybrid",
 //     year: 2026 // ADD THIS LINE
 //   },
 //   {
@@ -218,7 +218,7 @@
 //     location: "Amsterdam | Netherlands",
 //     image: Foodmeet_2026,
 //     link: "",
-//     type: "Conference",
+//     type: "Hybrid",
 //     year: 2026 // ADD THIS LINE
 //   },
 //   {
@@ -228,7 +228,7 @@
 //     location: "Amsterdam | Netherlands",
 //     image: Agritech_2026,
 //     link: "",
-//     type: "Conference",
+//     type: "Hybrid",
 //     year: 2026 // ADD THIS LINE
 //   },
 //   {
@@ -238,7 +238,7 @@
 //     location: "Amsterdam | Netherlands",
 //     image: Foodtech_2026,
 //     link: "",
-//     type: "Conference",
+//     type: "Hybrid",
 //     year: 2026 // ADD THIS LINE
 //   },
 //   {
@@ -248,7 +248,7 @@
 //     location: "Zurich | Switzerland",
 //     image: GPS_2026,
 //     link: "",
-//     type: "Conference",
+//     type: "Hybrid",
 //     year: 2026 // ADD THIS LINE
 //   },
 //   {
@@ -258,7 +258,7 @@
 //     location: "Zurich | Switzerland",
 //     image: Material_Sciences_2026,
 //     link: "",
-//     type: "Conference",
+//     type: "Hybrid",
 //     year: 2026 // ADD THIS LINE
 //   },
 //   {
@@ -268,7 +268,7 @@
 //     location: "Zurich | Switzerland",
 //     image: Earth_Sciences_2026,
 //     link: "",
-//     type: "Conference",
+//     type: "Hybrid",
 //     year: 2026 // ADD THIS LINE
 //   },
 //   {
@@ -278,7 +278,7 @@
 //     location: "Osaka | Japan",
 //     image: TECHMATICS_2026,
 //     link: "",
-//     type: "Conference",
+//     type: "Hybrid",
 //     year: 2026 // ADD THIS LINE
 //   },
 //   {
@@ -288,7 +288,7 @@
 //     location: "Osaka | Japan",
 //     image: Biomed_2026,
 //     link: "",
-//     type: "Conference",
+//     type: "Hybrid",
 //     year: 2026 // ADD THIS LINE
 //   },
 //   {
@@ -298,7 +298,7 @@
 //     location: "Osaka | Japan",
 //     image: Industrial_Engineering_2026,
 //     link: "",
-//     type: "Conference",
+//     type: "Hybrid",
 //     year: 2026 // ADD THIS LINE
 //   },
 //   {
@@ -308,7 +308,7 @@
 //     location: "Seoul | South Korea",
 //     image: Nanotechnology_2026,
 //     link: "",
-//     type: "Conference",
+//     type: "Hybrid",
 //     year: 2026 // ADD THIS LINE
 //   },
 //   {
@@ -318,7 +318,7 @@
 //     location: "Seoul | South Korea",
 //     image: Nanomaterials_2026,
 //     link: "",
-//     type: "Conference",
+//     type: "Hybrid",
 //     year: 2026 // ADD THIS LINE
 //   },
 //   {
@@ -328,7 +328,7 @@
 //     location: "Seoul | South Korea",
 //     image: Nanomedicine_2026,
 //     link: "",
-//     type: "Conference",
+//     type: "Hybrid",
 //     year: 2026 // ADD THIS LINE
 //   },
 //   {
@@ -338,7 +338,7 @@
 //     location: "Stockholm | Sweden",
 //     image: GBS_2026,
 //     link: "",
-//     type: "Conference",
+//     type: "Hybrid",
 //     year: 2026 // ADD THIS LINE
 //   },
 //   {
@@ -348,7 +348,7 @@
 //     location: "Stockholm | Sweden",
 //     image: WBC_2026,
 //     link: "",
-//     type: "Conference",
+//     type: "Hybrid",
 //     year: 2026 // ADD THIS LINE
 //   },
 //   {
@@ -358,7 +358,7 @@
 //     location: "Stockholm | Sweden",
 //     image: IBC_2026,
 //     link: "",
-//     type: "Conference",
+//     type: "Hybrid",
 //     year: 2026 // ADD THIS LINE
 //   },
 //   {
@@ -368,7 +368,7 @@
 //     location: "Austin | Texas",
 //     image: stemcell_2026,
 //     link: "",
-//     type: "Conference",
+//     type: "Hybrid",
 //     year: 2026 // ADD THIS LINE
 //   },
 //   {
@@ -378,7 +378,7 @@
 //     location: "Austin | Texas",
 //     image: AI_Healthcare_2026,
 //     link: "",
-//     type: "Conference",
+//     type: "Hybrid",
 //     year: 2026 // ADD THIS LINE
 //   },
 //   {
@@ -388,7 +388,7 @@
 //     location: "Austin | Texas",
 //     image: Climate_2026,
 //     link: "",
-//     type: "Conference",
+//     type: "Hybrid",
 //     year: 2026 // ADD THIS LINE
 //   },
 //   {
@@ -398,7 +398,7 @@
 //     location: "Singapore City | Singapore",
 //     image: Forensics_2026,
 //     link: "",
-//     type: "Conference",
+//     type: "Hybrid",
 //     year: 2026 // ADD THIS LINE
 //   }
 // ];
