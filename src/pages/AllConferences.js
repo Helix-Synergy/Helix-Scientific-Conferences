@@ -37,7 +37,7 @@ const fieldImages = {
 
 // Authoritative 2027 in-person conference catalogue: Helix-2027(1).xlsx
 const conferenceData = [
-  { field: "tech", title: "World Quantam Technology Summit", shortName: "QUANTUMTECH-2027", date: "Feb 22-23 | 2027", venue: "Osaka | Japan", link: "https://quantumtech.helixconferences.com/" },
+  { field: "tech", title: "World Quantum Technology Summit", shortName: "QUANTUMTECH-2027", date: "Feb 22-23 | 2027", venue: "Osaka | Japan", link: "https://quantumtech.helixconferences.com/" },
   { field: "SCIENCE & TECHNOLOGY", title: "Zero-Trust Security & AI Defense Forum", shortName: "ZEROTRUSTAI-2027", date: "Feb 22-23 | 2027", venue: "Osaka | Japan", link: "https://zerotrust-ai.helixconferences.com/" },
   { field: "e", title: "Smart Materials, Nanotech & Advanced Manufacturing Congress", shortName: "SMARTMATERIALS-2027", date: "Feb 22-23 | 2027", venue: "Osaka | Japan", link: "https://smartmaterials.helixconferences.com/" },
   { field: "energy", title: "Advanced Materials & Clean Energy Forum", shortName: "MATENERGY-2027", date: "Feb 22-23 | 2027", venue: "Osaka | Japan", link: "https://advancedmaterials.helixconferences.com/" },
@@ -45,16 +45,16 @@ const conferenceData = [
   { field: "ee", title: "AI Drug Discovery Conclave", shortName: "AIDRUG-2027", date: "Mar 22-23 | 2027", venue: "Singapore City, Singapore", link: "https://drugdiscovery.helixconferences.com/" },
   { field: "n", title: "Cell & Gene Therapy Manufacturing Summit", shortName: "CELLGENE-2027", date: "Mar 22-23 | 2027", venue: "Singapore City, Singapore", link: "https://cellgene.helixconferences.com/" },
   { field: "pharma-access", title: "Real-World Evidence & Pharma Access Forum", shortName: "PHARMACCESS-2027", date: "Mar 22-23 | 2027", venue: "Singapore City, Singapore", link: "https://pharma.helixconferences.com/" },
-  { field: "Food-Meet", title: "Food, Agriculture & Environmental Sciences Forum", shortName: "FOODMEET - 2027", date: "Apr 26-27 | 2027", venue: "Barcelona | Spain", link: "https://foodmeet.helixconferences.com/" },
+  { field: "Food-Meet", title: "Food, Agriculture & Environmental Sciences Forum", shortName: "FOODMEET-2027", date: "Apr 26-27 | 2027", venue: "Barcelona | Spain", link: "https://foodmeet.helixconferences.com/" },
   { field: "FOOD & AGRI", title: "Food Microbiome Summit", shortName: "FOODMICRO-2027", date: "Apr 26-27 | 2027", venue: "Barcelona, Spain", link: "https://foodmicrobiome.helixconferences.com/" },
   { field: "Food", title: "Regenerative AgriTech Forum", shortName: "AGRIREGEN-2027", date: "Apr 26-27 | 2027", venue: "Barcelona, Spain", link: "https://agritech.helixconferences.com/" },
   { field: "food-tech-expo", title: "Future FoodTech Expo", shortName: "FOODTECH-2027", date: "Apr 26-27 | 2027", venue: "Barcelona, Spain", link: "https://foodtech.helixconferences.com/" },
   { field: "millets", title: "Millets & Climate-Resilient Agriculture Summit", shortName: "MILLETS-2027", date: "Apr 26-27 | 2027", venue: "Barcelona, Spain", link: "https://millets.helixconferences.com/" },
-  { field: "medical", title: "Advanced Medical Practices Conclave", shortName: "MEDICLAVE 2027", date: "May 24-25 | 2027", venue: "Vienna | Ausrtia", link: "https://mediclave.helixconferences.com/" },
+  { field: "medical", title: "Advanced Medical Practices Conclave", shortName: "MEDICLAVE-2027", date: "May 24-25 | 2027", venue: "Vienna | Austria", link: "https://mediclave.helixconferences.com/" },
   { field: "Medi", title: "Digital Pathology & AI Diagnostics Congress", shortName: "DIGIPATH-2027", date: "May 24-25 | 2027", venue: "Vienna, Austria", link: "https://digital-pathology.helixconferences.com/" },
   { field: "MEDICAL", title: "Precision Medicine Summit", shortName: "PRECISIONMEDICINE-2027", date: "May 24-25 | 2027", venue: "Vienna, Austria", link: "https://precisionmedicine.helixconferences.com/" },
   { field: "medicine", title: "Aesthetic Medicine & Cosmetic Innovation Summit", shortName: "AESTHETICA-2027", date: "May 24-25 | 2027", venue: "Vienna, Austria", link: "https://cosmetology.helixconferences.com/" },
-  { field: "biocon", title: "International Conference on Applied Lifesciences", shortName: "BIOCON-2027", date: "Jun 29-30 | 2027", venue: "Amsterdem | Netherlands", link: "https://biocon.helixconferences.com/" },
+  { field: "biocon", title: "International Conference on Applied Life Sciences", shortName: "BIOCON-2027", date: "Jun 29-30 | 2027", venue: "Amsterdam | Netherlands", link: "https://biocon.helixconferences.com/" },
   { field: "LIFE SCIENCES", title: "International Synthetic Biology & Bioengineering Forum", shortName: "SYNBIO-2027", date: "Jun 29-30 | 2027", venue: "Amsterdam, Netherlands", link: "https://syntheticbiology.helixconferences.com/" },
   { field: "Bio", title: "Microbiome Therapeutics Summit", shortName: "MICROBIOME-2027", date: "Jun 29-30 | 2027", venue: "Amsterdam, Netherlands", link: "https://microbiome.helixconferences.com/" },
   { field: "rare", title: "International Rare Disease & Orphan Drug Congress", shortName: "RAREDISEASE-2027", date: "Jun 29-30 | 2027", venue: "Amsterdam, Netherlands", link: "https://raredisease.helixconferences.com/" },
