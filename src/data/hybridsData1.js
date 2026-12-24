@@ -19,7 +19,7 @@
 // import ICC_2026 from "../assets/images/Hybrid/ICC_2026.webp";
 // import Industrial_Engineering_2026 from "../assets/images/Hybrid/Industrial_Engineering_2026.webp";
 // import Material_Sciences_2026 from "../assets/images/Hybrid/Material_Sciences_2026.webp";
-// import MEDICLAVE_2025 from "../assets/images/Hybrid/MEDICLAVE_2025.webp";
+// import MEDICLAVE_2025 from "../assets/images/Hybrid/MEDICLAVE_2025.jpg";
 // import Nanomaterials_2026 from "../assets/images/Hybrid/Nanomaterials_2026.webp";
 // import Nanomedicine_2026 from "../assets/images/Hybrid/Nanomedicine_2026.webp";
 // import Nanotechnology_2026 from "../assets/images/Hybrid/Nanotechnology_2026.webp";
@@ -27,14 +27,14 @@
 // import PHARMAMEET_2026 from "../assets/images/Hybrid/PHARMAMEET_2026.webp";
 // import Pharmacy_2026 from "../assets/images/Hybrid/Pharmacy_2026.webp";
 // import Surgical_Nursing_2026 from "../assets/images/Hybrid/Surgical_Nursing_2026.webp";
-// import TECHMATICS_2026 from "../assets/images/Hybrid/TECHMATICS_2026.webp";
+// import TECHMATICS_2026 from "../assets/images/Hybrid/TECHMATICS_2026.jpg";
 // import WBC_2026 from "../assets/images/Hybrid/WBC_2026.webp";
 // import stemcell_2026 from "../assets/images/Hybrid/stemcell_2026.webp";
-// import Techmatics_2026 from '../assets/images/Hybrid/TECHMATICS_2026.webp'
+// import Techmatics_2026 from '../assets/images/Hybrid/TECHMATICS_2026.jpg'
 // import Pharmatech_2026 from '../assets/images/Hybrid/Pharmacy_2026.webp'
-// import Biocon_2025 from '../assets/images/Hybrid/BIOCON_2025.webp'
-// import Pharmatech_2025 from '../assets/images/Hybrid/PHARMATECH_2025.webp'
-// import Mediclave_2025 from '../assets/images/Hybrid/MEDICLAVE_2025.webp'
+// import Biocon_2025 from '../assets/images/Hybrid/BIOCON_2025.jpg'
+// import Pharmatech_2025 from '../assets/images/Hybrid/PHARMATECH_2025.jpg'
+// import Mediclave_2025 from '../assets/images/Hybrid/MEDICLAVE_2025.jpg'
 
 
 // export const hybridsData = [
@@ -414,12 +414,12 @@
 
 
 import Foodmeet_2026 from "../assets/images/Hybrid/Foodmeet_2026.jpg";
-import Techmatics_2026 from '../assets/images/Hybrid/TECHMATICS_2026.webp'
-import Biocon_2025 from '../assets/images/Hybrid/BIOCON_2025.webp'
-import Pharmatech_2025 from '../assets/images/Hybrid/PHARMATECH_2025.webp'
-import Mediclave_2025 from '../assets/images/Hybrid/MEDICLAVE_2025.webp'
-import Nursing from "../assets/images/Hybrid/Nursing.webp"
-import AiDrug from "../assets/images/Hybrid/AiDrug.webp"
+import Techmatics_2026 from '../assets/images/Hybrid/TECHMATICS_2026.jpg'
+import Biocon_2025 from '../assets/images/Hybrid/BIOCON_2025.jpg'
+import Pharmatech_2025 from '../assets/images/Hybrid/PHARMATECH_2025.jpg'
+import Mediclave_2025 from '../assets/images/Hybrid/MEDICLAVE_2025.jpg'
+import Nursing from "../assets/images/Hybrid/Nursing.jpg"
+import AiDrug from "../assets/images/Hybrid/AiDrug.jpg"
 export const hybridsData = [
   // FOOD & AGRI (Apr 26-27, 2027)
   {
