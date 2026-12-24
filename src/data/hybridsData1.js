@@ -9,7 +9,7 @@
 // import Earth_Sciences_2026 from "../assets/images/Hybrid/Earth_Sciences_2026.webp";
 // import Environmental_Chemistry_2026 from "../assets/images/Hybrid/Environmental_Chemistry_2026.webp";
 // import Environmental_Medicine_2026 from "../assets/images/Hybrid/Environmental_Medicine_2026.webp";
-// import Foodmeet_2026 from "../assets/images/Hybrid/Foodmeet_2026.webp";
+// import Foodmeet_2026 from "../assets/images/Hybrid/Foodmeet_2026.jpg";
 // import Foodtech_2026 from "../assets/images/Hybrid/Foodtech_2026.webp";
 // import Forensics_2026 from "../assets/images/Hybrid/Forensics_2026.webp";
 // import GBS_2026 from "../assets/images/Hybrid/GBS_2026.webp";
@@ -413,7 +413,7 @@
 
 
 
-import Foodmeet_2026 from "../assets/images/Hybrid/Foodmeet_2026.webp";
+import Foodmeet_2026 from "../assets/images/Hybrid/Foodmeet_2026.jpg";
 import Techmatics_2026 from '../assets/images/Hybrid/TECHMATICS_2026.webp'
 import Biocon_2025 from '../assets/images/Hybrid/BIOCON_2025.webp'
 import Pharmatech_2025 from '../assets/images/Hybrid/PHARMATECH_2025.webp'
