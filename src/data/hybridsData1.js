@@ -476,7 +476,7 @@ export const hybridsData = [
   // MEDICAL (May 24-25, 2027)
   {
     title: "Advanced Medical Practices Conclave",
-    code: "MEDICLAVE 2027",
+    code: "MEDICLAVE-2027",
     date: "May 24-25, 2027",
     location: "Vienna | Austria",
     image: Mediclave_2025,
@@ -517,7 +517,7 @@ export const hybridsData = [
 
   // LIFE SCIENCES (Jun 29-30, 2027)
   {
-    title: "International Conference on Applied Lifesciences",
+    title: "International Conference on Applied Life Sciences",
     code: "BIOCON-2027",
     date: "Jun 29-30, 2027",
     location: "Amsterdam | Netherlands",
