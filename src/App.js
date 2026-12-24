@@ -175,7 +175,8 @@ function App() {
             {/* --- Routes for Stripe payment redirects --- */}
             <Route path="/stripe-success" element={<StripeSuccessPage />} />
             <Route path="/stripe-cancel" element={<StripeCancelPage />} />
-<Route path="/registration/:slug" element={<RegistrationForm />} />
+<Route path="/registration" element={<RegistrationForm />} />
+            <Route path="/registration/:slug" element={<RegistrationForm />} />
 
             {/* Catch-all route for 404 Not Found pages */}
             <Route path="*" element={<NotFound />} />
