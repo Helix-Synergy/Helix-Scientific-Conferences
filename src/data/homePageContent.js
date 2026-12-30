@@ -46,80 +46,32 @@ const testimonialAvatar3 =
 export const heroSlides = [
   {
     backgroundImage: Quantum,
-    mainTitle: "World Science & Technology Summit",
-    subHeading: "QUANTUMTECH-2026  - Sept 24-25, 2026 | Osaka | Japan",
-    button1: {
-      text: "View Conference Details",
-      link: "https://quantumtech.helixconferences.com/",
-      target: "_blank",
-    },
+    mainTitle: "World Quantum Technology Summit",
+    subHeading: "QUANTUMTECH-2027 - Feb 22-23, 2027 | Osaka | Japan",
+    button1: { text: "View Conference Details", link: "https://quantumtech.helixconferences.com/", target: "_blank" },
     button2: { text: "Register Now", link: "/buy-a-ticket" },
   },
-  // FoodMic
   {
-    backgroundImage:  ZeroTrustAI,
-    mainTitle: "Zero-Trust Security & AI Defense Forum",
-    subHeading: "ZERO-TRUST AI-2026  - Sept 24-25, 2026 | Osaka | Japan",
-    button1: {
-      text: "View Conference Details",
-      link: "https://zerotrust-ai.helixconferences.com/",
-      target: "_blank",
-    },
+    backgroundImage: Foodmeet_2026,
+    mainTitle: "Food, Agriculture & Environmental Sciences Forum",
+    subHeading: "FOODMEET-2027 - Apr 26-27, 2027 | Barcelona | Spain",
+    button1: { text: "View Conference Details", link: "https://foodmeet.helixconferences.com/", target: "_blank" },
     button2: { text: "Register Now", link: "/buy-a-ticket" },
   },
   {
     backgroundImage: Pharma,
     mainTitle: "Advanced Pharmaceutical Sciences Forum",
-    subHeading: "PHARMATECH-2026 - Oct 22-23, 2026 | Singapore | Singapore City",
-    button1: {
-      text: "View Conference Details",
-      link: "https://pharmatech.helixconferences.com/",
-      target: "_blank",
-    },
+    subHeading: "PHARMATECH-2027 - Mar 22-23, 2027 | Singapore | Singapore City",
+    button1: { text: "View Conference Details", link: "https://pharmatech.helixconferences.com/", target: "_blank" },
     button2: { text: "Register Now", link: "/buy-a-ticket" },
   },
   {
     backgroundImage: AiDrug,
     mainTitle: "AI Drug Discovery Conclave",
-    subHeading: "AI DRUG-2026 - Oct 22-23, 2026 | Singapore | Singapore City",
-    button1: {
-      text: "View Conference Details",
-      link: "https://drugdiscovery.helixconferences.com/",
-      target: "_blank",
-    },
+    subHeading: "AIDRUG-2027 - Mar 22-23, 2027 | Singapore | Singapore City",
+    button1: { text: "View Conference Details", link: "https://drugdiscovery.helixconferences.com/", target: "_blank" },
     button2: { text: "Register Now", link: "/buy-a-ticket" },
   },
-  {
-    backgroundImage: NurseSummit,
-    mainTitle: "Nursing & Nurse Practices Conclave",
-    subHeading: "NURSESUMMIT-2026 - Nov 19-20, 2026 | Dubai | UAE",
-    button1: {
-      text: "View Conference Details",
-      link: "https://nursesummit.helixconferences.com/",
-      target: "_blank",
-    },
-    button2: { text: "Register Now", link: "/buy-a-ticket" },
-  },
-   {
-    backgroundImage: AiNurse,
-    mainTitle: "AI & Digital Nursing Forum",
-    subHeading: "AINURSE-2026 - Nov 19-20, 2026 | Dubai | UAE",
-    button1: {
-      text: "View Conference Details",
-      link: "https://nursing.helixconferences.com/",
-      target: "_blank",
-    },
-    button2: { text: "Register Now", link: "/buy-a-ticket" },
-  },
-  
-
-  // {
-  //   backgroundImage: Nursing,
-  //   mainTitle: " Nursing & Nurse Practices Conclave",
-  //   subHeading: "NURSESUMMIT-2026 - Nov 19-20, 2026 | Dubai | UAE",
-  //   button1: { text: "View Conference Details", link: "/", target: "_blank" },
-  //   button2: { text: "Register Now", link: "/buy-a-ticket" },
-  // },
 ];
 
 export const statisticsData = [
