@@ -72,13 +72,6 @@ export const heroSlides = [
     button1: { text: "View Conference Details", link: "https://drugdiscovery.helixconferences.com/", target: "_blank" },
     button2: { text: "Register Now", link: "/buy-a-ticket" },
   },
-  {
-    backgroundImage: NurseSummit,
-    mainTitle: "Nursing & Nurse Practices Conclave",
-    subHeading: "NURSESUMMIT-2027 - [CONFIRM DATES] | [CONFIRM LOCATION]",
-    button1: { text: "View Conference Details", link: "https://nursesummit.helixconferences.com/", target: "_blank" },
-    button2: { text: "Register Now", link: "/buy-a-ticket" },
-  },
 ];
 
 export const statisticsData = [
