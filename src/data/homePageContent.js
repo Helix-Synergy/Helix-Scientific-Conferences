@@ -48,7 +48,7 @@ export const heroSlides = [
     backgroundImage: Quantum,
     mainTitle: "World Quantum Technology Summit",
     subHeading: "QUANTUMTECH-2027 - Feb 22-23, 2027 | Osaka | Japan",
-    button1: { text: "View Conference Details", link: "https://techmatics.helixconferences.com/", target: "_blank" },
+    button1: { text: "View Conference Details", link: "https://quantumtech.helixconferences.com/", target: "_blank" },
     button2: { text: "Register Now", link: "/buy-a-ticket" },
   },
   {
