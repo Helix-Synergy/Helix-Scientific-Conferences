@@ -6,7 +6,7 @@ import { X, Loader2, CreditCard } from "lucide-react";
 import webinarsData from "../data/webinarsData1";
 import hybridsData from "../data/hybridsData1";
 
-const API_BASE_URL = process.env.REACT_APP_BACKEND_URL || "https://backend-code-6vqy.onrender.com";
+const API_BASE_URL = (process.env.REACT_APP_BACKEND_URL || "https://backend-code-6vqy.onrender.com").trim().replace(/\/+$/, "");
 
 const loadRazorpayScript = () => {
   return new Promise((resolve) => {
