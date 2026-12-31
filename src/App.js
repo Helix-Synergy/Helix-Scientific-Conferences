@@ -1,36 +1,55 @@
-import React, { useEffect } from "react";
+import React, { useEffect, Suspense, lazy } from "react";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import axios from "axios";
 import { CursorProvider } from "./components/CustomCursor";
 import Layout from "./components/Layout/Layout";
 
 // Import your page components
-import Home from "./pages/Home";
-import AboutUs from "./pages/AboutUs";
-import Hybrids from "./pages/Hybrids";
-import Webinars from "./pages/Webinars";
-import Testimonials from "./pages/Testimonials";
-import Blog from "./pages/Blog";
-import Journals from "./pages/Journals";
-import Contact from "./pages/Contact";
-import BuyATicket from "./pages/BuyATicket";
-import Committees from "./pages/Committees";
-import Speakers from "./pages/Speakers";
-import Schedule from "./pages/Schedule";
-import Gallery from "./components/Gallery/QuantumGallery";
-import CallForPapers from "./pages/CallForPapers";
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 import ScrollToTop from "./components/ScrollToTop";
-import SuccessPage from "./pages/SuccessPage";
+
 
 // Import the NotFound component you created
 import NotFound from "./pages/NotFound";
 
 // --- NEW: Import the RegistrationForm component ---
-import TermsOfUse from "./pages/TermsOfUse";
-import PrivacyPolicy from "./pages/PrivacyPolicy";
-import RegistrationForm from "./pages/RegistrationPageUpdated";
-import AllConferences from "./pages/AllConferences";
 
+
+
+
+
+const Home = lazy(() => import("./pages/Home"));
+const AboutUs = lazy(() => import("./pages/AboutUs"));
+const Hybrids = lazy(() => import("./pages/Hybrids"));
+const Webinars = lazy(() => import("./pages/Webinars"));
+const Testimonials = lazy(() => import("./pages/Testimonials"));
+const Blog = lazy(() => import("./pages/Blog"));
+const Journals = lazy(() => import("./pages/Journals"));
+const Contact = lazy(() => import("./pages/Contact"));
+const BuyATicket = lazy(() => import("./pages/BuyATicket"));
+const Committees = lazy(() => import("./pages/Committees"));
+const Speakers = lazy(() => import("./pages/Speakers"));
+const Schedule = lazy(() => import("./pages/Schedule"));
+const Gallery = lazy(() => import("./components/Gallery/QuantumGallery"));
+const CallForPapers = lazy(() => import("./pages/CallForPapers"));
+const SuccessPage = lazy(() => import("./pages/SuccessPage"));
+const TermsOfUse = lazy(() => import("./pages/TermsOfUse"));
+const PrivacyPolicy = lazy(() => import("./pages/PrivacyPolicy"));
+const RegistrationForm = lazy(() => import("./pages/RegistrationPageUpdated"));
+const AllConferences = lazy(() => import("./pages/AllConferences"));
 // --- NEW: Placeholder components for Stripe redirects ---
 // These will be displayed when Stripe redirects the user back to your site
 const StripeSuccessPage = () => (
@@ -145,6 +164,7 @@ function App() {
       <ScrollToTop />
       <CursorProvider>
         <Layout>
+          <Suspense fallback={<div className="min-h-[50vh] flex items-center justify-center" role="status">Loading page...</div>}>
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<AboutUs />} />
@@ -182,6 +202,7 @@ function App() {
             <Route path="*" element={<NotFound />} />
 
           </Routes>
+          </Suspense>
         </Layout>
       </CursorProvider>
     </Router>

@@ -46,7 +46,7 @@ function Home() {
               contactPoint: [
                 {
                   "@type": "ContactPoint",
-                  telephone: "+1-757-656-7778",
+                  telephone: "+1-619-567-0156",
                   contactType: "Customer Service",
                   areaServed: "Worldwide",
                   availableLanguage: "English",
