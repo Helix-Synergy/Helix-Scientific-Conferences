@@ -15,7 +15,7 @@ import innovationImageB from "../assets/images/homePage/innovationImageB.jpg";
 import innovationImageC from "../assets/images/homePage/innovationImageC.jpg";
 import innovationImageD from "../assets/images/homePage/innovationImageD.jpg";
 import innovationImageE from "../assets/images/homePage/innovationImageE.jpg";
-import Foodmeet_2026 from "../assets/images/Hybrid/Foodmeet_2026.jpg";
+import Foodmeet2027Hero from "../assets/images/Hybrid/foodmeet-2027-hero.jpg";
 
 import FoodMircobiome from "../assets/images/Hybrid/FoodMicroBiome.jpg";
 import Agritech from "../assets/images/Hybrid/Agritech.jpg";
@@ -52,7 +52,7 @@ export const heroSlides = [
     button2: { text: "Register Now", link: "/buy-a-ticket" },
   },
   {
-    backgroundImage: Foodmeet_2026,
+    backgroundImage: Foodmeet2027Hero,
     mainTitle: "Food, Agriculture & Environmental Sciences Forum",
     subHeading: "FOODMEET-2027 - Apr 26-27, 2027 | Barcelona | Spain",
     button1: { text: "View Conference Details", link: "https://foodmeet.helixconferences.com/", target: "_blank" },
