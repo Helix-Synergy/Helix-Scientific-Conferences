@@ -116,7 +116,7 @@ const handleSubmit = async (e) => {
             contactPoint: [
               {
                 "@type": "ContactPoint",
-                telephone: "+1-757-656-7778",
+                telephone: "+1-619-567-0156",
                 contactType: "customer service",
                 areaServed: "US",
                 availableLanguage: ["English"],
@@ -289,7 +289,7 @@ const handleSubmit = async (e) => {
                   <PhoneIcon className="w-6 h-6 sm:w-7 sm:h-7 mr-3 sm:mr-4 text-blue-300 flex-shrink-0" />
                   <div>
                     <p className="font-semibold">Phone Numbers</p>
-                    <p>+1-305-239-8055</p>
+                    <p>+1-619-567-0156</p>
                     {/* <p>+91 9000146000</p> */}
                   </div>
                 </div>
