@@ -301,7 +301,7 @@ function Footer() {
                     className="w-5 h-5 mr-3 text-green-500 flex-shrink-0"
                   />
                   <a
-                    href="https://wa.me/+17159905583"
+                    href="https://wa.me/16195670156"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="
@@ -310,7 +310,7 @@ function Footer() {
                     onMouseEnter={handleLinkMouseEnter}
                     onMouseLeave={handleLinkMouseLeave}
                   >
-                    +1-305-239-8055
+                    +1-619-567-0156
                   </a>
                 </p>
                 <p className="flex items-center justify-start group">
